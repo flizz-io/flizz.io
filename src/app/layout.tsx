@@ -3,6 +3,9 @@ import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import { ReactNode } from 'react';
 
+import { TooltipProvider } from '@/ui/tooltip';
+import { Toaster } from '@/ui/sonner';
+
 const geistSans = Geist({
 	variable: '--font-geist-sans',
 	subsets: ['latin']
@@ -36,7 +39,10 @@ const RootLayout = ({
 			<body
 				className={`${geistSans.variable} ${geistMono.variable} antialiased`}
 			>
-				{children}
+				<TooltipProvider>
+					{children}
+					<Toaster position="bottom-right" />
+				</TooltipProvider>
 			</body>
 		</html>
 	);
