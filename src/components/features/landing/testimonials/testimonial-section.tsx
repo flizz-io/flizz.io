@@ -1,11 +1,17 @@
 'use client';
 
-import { motion } from 'motion/react';
-import { useState } from 'react';
+import {
+	motion,
+	useAnimationFrame,
+	useMotionValue,
+	useSpring,
+	useTransform
+} from 'motion/react';
+import { useState, useEffect } from 'react';
 
 import { TestimonialCard } from './testimonial-card';
 
-const testimonialsRow1 = [
+const testimonialsRow1: TestimonialRowType[] = [
 	{
 		name: 'Marcus Lee',
 		role: 'Product Manager, NovaTech',
@@ -43,7 +49,7 @@ const testimonialsRow1 = [
 	}
 ];
 
-const testimonialsRow2 = [
+const testimonialsRow2: TestimonialRowType[] = [
 	{
 		name: 'Rui Hachi',
 		role: 'Solo SaaS Builder',
@@ -81,16 +87,75 @@ const testimonialsRow2 = [
 	}
 ];
 
-export function TestimonialSection() {
-	const [slow, setSlow] = useState(false);
+type TestimonialRowType = {
+	name: string;
+	role: string;
+	avatar: string;
+	text: string;
+	rating: number;
+};
+
+function TestimonialRow({
+	items,
+	speed
+}: {
+	items: TestimonialRowType[];
+	speed: number;
+}) {
+	const [hovered, setHovered] = useState(false);
+	const velocity = useSpring(speed, {
+		stiffness: 200,
+		damping: 50
+	});
+
+	useEffect(() => {
+		velocity.set(hovered ? 0 : speed);
+	}, [hovered, speed, velocity]);
+
+	const baseX = useMotionValue(0);
+
+	useAnimationFrame((t, delta) => {
+		const moveBy = velocity.get() * (Math.min(delta, 50) / 1000);
+		baseX.set(baseX.get() + moveBy);
+	});
+
+	const x = useTransform(baseX, (v) => {
+		if (speed < 0) {
+			return `${v % 50}%`;
+		} else {
+			return `${(v % 50) - 50}%`;
+		}
+	});
 
 	return (
-		<section className="py-24 bg-background overflow-hidden flizz-container">
+		<div
+			className="overflow-hidden"
+			onMouseEnter={() => setHovered(true)}
+			onMouseLeave={() => setHovered(false)}
+		>
+			<motion.div
+				className="flex w-max gap-6"
+				style={{ x }}
+			>
+				{[...items, ...items].map((testimonial, i) => (
+					<TestimonialCard
+						key={i}
+						{...testimonial}
+					/>
+				))}
+			</motion.div>
+		</div>
+	);
+}
+
+export function TestimonialSection() {
+	return (
+		<section className="bg-background flizz-container overflow-hidden py-24">
 			{/* Heading */}
 			<div className="mb-12">
-				<h2 className="text-3xl md:text-5xl font-medium text-center text-foreground">
+				<h2 className="text-foreground text-center text-3xl font-medium md:text-5xl">
 					We love what we do, and{' '}
-					<span className="font-serif italic text-muted-foreground">
+					<span className="text-muted-foreground font-serif italic">
 						they love the results.
 					</span>
 				</h2>
@@ -107,56 +172,16 @@ export function TestimonialSection() {
 				}}
 			>
 				{/* Row 1 (Right → Left) */}
-				<div
-					className="overflow-hidden"
-					onMouseEnter={() => setSlow(true)}
-					onMouseLeave={() => setSlow(false)}
-				>
-					<motion.div
-						className="flex gap-6 w-max"
-						animate={{ x: ['0%', '-50%'] }}
-						transition={{
-							ease: 'linear',
-							duration: slow ? 100 : 40,
-							repeat: Infinity
-						}}
-					>
-						{[...testimonialsRow1, ...testimonialsRow1].map(
-							(testimonial, i) => (
-								<TestimonialCard
-									key={`row1-${i}`}
-									{...testimonial}
-								/>
-							)
-						)}
-					</motion.div>
-				</div>
+				<TestimonialRow
+					items={testimonialsRow1}
+					speed={-1.25}
+				/>
 
 				{/* Row 2 (Left → Right) */}
-				<div
-					className="overflow-hidden"
-					onMouseEnter={() => setSlow(true)}
-					onMouseLeave={() => setSlow(false)}
-				>
-					<motion.div
-						className="flex gap-6 w-max"
-						animate={{ x: ['-50%', '0%'] }}
-						transition={{
-							ease: 'linear',
-							duration: slow ? 90 : 45,
-							repeat: Infinity
-						}}
-					>
-						{[...testimonialsRow2, ...testimonialsRow2].map(
-							(testimonial, i) => (
-								<TestimonialCard
-									key={`row2-${i}`}
-									{...testimonial}
-								/>
-							)
-						)}
-					</motion.div>
-				</div>
+				<TestimonialRow
+					items={testimonialsRow2}
+					speed={1.11}
+				/>
 			</div>
 		</section>
 	);

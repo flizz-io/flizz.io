@@ -54,7 +54,7 @@ export default function HeroSection() {
 	return (
 		<div className="relative h-screen w-full overflow-hidden">
 			<video
-				className="absolute top-0 left-0 z-0 h-full w-full object-cover"
+				className="absolute top-0 left-0 z-1 h-full w-full mask-b-from-0 mask-b-to-99% object-cover"
 				src="/bannervideo.mp4"
 				autoPlay
 				loop
@@ -62,29 +62,32 @@ export default function HeroSection() {
 				playsInline
 			/>
 
+			<div className="absolute inset-0 z-2 bg-white/70" />
+
 			<motion.div
 				variants={container}
 				initial="hidden"
 				animate="show"
-				className="relative z-2 mx-auto flex h-full w-full flex-col items-center justify-center bg-white/70 px-4 pt-32 pb-20 text-center sm:px-6 lg:px-8"
+				className="relative z-3 mx-auto flex h-full w-full flex-col items-center justify-center px-4 pt-32 pb-20 text-center sm:px-6 lg:px-8"
 			>
 				<motion.div
 					variants={item}
-					className="max-w-4xl space-y-6"
+					className="max-w-4xl space-y-4 md:space-y-6"
 				>
-					<h1 className="p-4 text-4xl leading-[1.1] font-semibold tracking-tight text-gray-900 md:text-6xl lg:text-7xl">
-						Your Technology Partner for{' '}
-						<br className="hidden md:block" />
+					<h1 className="grid text-[clamp(1.625rem,0.5rem+5vw,4.25rem)] leading-[1.2] font-medium tracking-tight text-gray-900">
+						<span className="bg-linear-to-r from-neutral-600 via-neutral-950 to-neutral-600 bg-clip-text text-balance text-transparent">
+							Your Technology Partner for
+						</span>
 						<span className="text-[#2563eb]">What&apos;s Next</span>
 					</h1>
 
-					<div className="mx-auto max-w-3xl space-y-4 p-6 md:p-8">
-						<h2 className="text-xl font-medium text-gray-800 md:text-2xl">
+					<div className="mx-auto max-w-4xl space-y-4 p-6 md:p-8">
+						<h2 className="text-[clamp(1rem,0.8393rem+0.7143vw,1.375rem)] font-medium text-gray-800">
 							We build transparent, maintainable systems that give
 							you freedom to pivot, scale, or switch vendors
 							without starting over.
 						</h2>
-						<p className="text-base leading-relaxed text-gray-600 md:text-lg">
+						<p className="text-base text-[clamp(0.875rem,0.8214rem+0.2381vw,1rem)] leading-relaxed text-gray-600">
 							Technology decisions have long-term consequences. We
 							bring both technical expertise and business
 							perspective to every project, building solutions
@@ -104,9 +107,11 @@ export default function HeroSection() {
 						style={{ x: smoothX, y: smoothY }}
 						onMouseMove={handleMouseMove}
 						onMouseLeave={handleMouseLeave}
-						className="relative flex h-40 w-40 cursor-pointer items-center justify-center rounded-full border border-white/70 bg-linear-to-b from-blue-500 to-cyan-400 text-lg font-medium text-white shadow-[0_0_80px_rgba(59,130,246,0.7)]"
+						className="relative isolate grid size-30 place-items-center rounded-full text-sm font-medium md:size-40 md:text-lg"
 					>
-						Get Started
+						<span className="absolute inset-0 -z-1 animate-[rotate-infinity_6s_linear_infinite] rounded-full bg-linear-to-b from-blue-500 to-cyan-400 blur-lg" />
+						<span className="absolute inset-0 z-2 rounded-full border border-white" />
+						<span className="text-white">Get Started</span>
 					</motion.button>
 				</motion.div>
 			</motion.div>

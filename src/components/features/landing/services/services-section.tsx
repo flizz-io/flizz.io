@@ -1,14 +1,27 @@
 'use client';
 
+import { useRef } from 'react';
+import { useScroll } from 'motion/react';
+
 import { servicesData } from './services-data';
+import { ServiceCard } from './service-card-2.0';
 
 export default function ServicesSection() {
+	const containerRef = useRef<HTMLDivElement>(null);
+	const { scrollYProgress } = useScroll({
+		target: containerRef,
+		offset: ['start start', 'end end']
+	});
+
 	return (
-		<section className="w-full bg-[#f8f9fa] py-32 relative">
-			<div className="max-w-7xl mx-auto px-4 md:px-8">
+		<section
+			ref={containerRef}
+			className="relative w-full bg-[#f8f9fa] py-32"
+		>
+			<div className="mx-auto max-w-7xl px-4 md:px-8">
 				{/* Section Header */}
-				<div className="flex flex-col items-center justify-center text-center mb-24 max-w-3xl mx-auto">
-					<div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-gray-200 shadow-sm mb-6">
+				<div className="mx-auto mb-24 flex max-w-3xl flex-col items-center justify-center text-center">
+					<div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-4 py-1.5 shadow-sm">
 						<svg
 							width="14"
 							height="14"
@@ -27,7 +40,7 @@ export default function ServicesSection() {
 							Capabilities
 						</span>
 					</div>
-					<h2 className="text-4xl md:text-5xl font-semibold text-gray-900 tracking-tight mb-6">
+					<h2 className="mb-6 text-4xl font-semibold tracking-tight text-gray-900 md:text-5xl">
 						End-to-End Solutions
 					</h2>
 					<p className="text-lg text-gray-600">
@@ -40,66 +53,13 @@ export default function ServicesSection() {
 				{/* Sticky Cards Container */}
 				<div className="relative flex flex-col items-center">
 					{servicesData.map((service, index) => (
-						<div
+						<ServiceCard
 							key={service.id}
-							className="sticky w-full max-w-5xl bg-white rounded-3xl p-6 md:p-10 shadow-[0_8px_40px_-15px_rgba(0,0,0,0.08)] border border-gray-100 flex flex-col md:flex-row gap-8 md:gap-16 items-center"
-							// We map the top position dynamically so they stack neatly as you scroll
-							style={{
-								top: `calc(120px + ${index * 30}px)`,
-								zIndex: index,
-								marginBottom: '40px'
-							}}
-						>
-							{/* Left Image / Graphic Side */}
-							<div
-								className={`w-full md:w-[45%] h-64 md:h-[400px] rounded-2xl bg-linear-to-br ${service.gradient} flex items-center justify-center relative overflow-hidden shrink-0`}
-							>
-								{/* Decorative abstract elements */}
-								<div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-								<div className="absolute bottom-0 left-0 w-48 h-48 bg-black/10 rounded-full blur-2xl translate-y-1/2 -translate-x-1/4"></div>
-								<div className="relative z-10 w-24 h-24 bg-white/20 backdrop-blur-md rounded-2xl border border-white/30 flex items-center justify-center shadow-2xl">
-									{service.icon}
-								</div>
-							</div>
-
-							{/* Right Content Side */}
-							<div className="w-full md:w-[55%] flex flex-col">
-								<h3 className="text-3xl md:text-4xl font-semibold text-gray-900 mb-4 tracking-tight">
-									{service.title}
-								</h3>
-								<p className="text-gray-600 text-lg leading-relaxed mb-8">
-									{service.description}
-								</p>
-
-								{/* Tags/Pills Grid like the user mockup */}
-								<div className="flex flex-wrap gap-3">
-									{service.tags.map((tag, tagIndex) => (
-										<div
-											key={tagIndex}
-											className="inline-flex items-center gap-2 px-4 py-2 bg-gray-50 border border-gray-200 rounded-full"
-										>
-											<div className="w-4 h-4 rounded-full bg-orange-500 text-white flex items-center justify-center shrink-0">
-												<svg
-													width="10"
-													height="10"
-													viewBox="0 0 24 24"
-													fill="none"
-													stroke="currentColor"
-													strokeWidth="3"
-													strokeLinecap="round"
-													strokeLinejoin="round"
-												>
-													<polyline points="20 6 9 17 4 12"></polyline>
-												</svg>
-											</div>
-											<span className="text-sm font-medium text-gray-800">
-												{tag}
-											</span>
-										</div>
-									))}
-								</div>
-							</div>
-						</div>
+							service={service}
+							index={index}
+							progress={scrollYProgress}
+							total={servicesData.length}
+						/>
 					))}
 				</div>
 

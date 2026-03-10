@@ -1,4 +1,15 @@
-export const servicesData = [
+import React, { JSX } from 'react';
+
+export type ServiceType = {
+	id: string;
+	title: string;
+	description: string;
+	tags: string[];
+	gradient: string;
+	icon: JSX.Element;
+};
+
+export const servicesData: ServiceType[] = [
 	{
 		id: 'custom-software',
 		title: 'Custom Software Development',

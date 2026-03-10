@@ -17,7 +17,7 @@ export function TestimonialCard({
 	rating = 5
 }: TestimonialCardProps) {
 	return (
-		<div className="flex w-[350px] shrink-0 flex-col gap-4 rounded-xl border border-black/5 bg-black/[0.02] p-6 shadow-sm dark:border-white/5 dark:bg-white/[0.02] sm:w-[400px]">
+		<div className="flex w-[350px] shrink-0 flex-col gap-4 rounded-xl border border-black/5 bg-black/[0.02] p-6 sm:w-[400px] dark:border-white/5 dark:bg-white/[0.02]">
 			<div className="flex items-center gap-1 text-[#f97316]">
 				{Array.from({ length: 5 }).map((_, i) => (
 					<Star
@@ -26,10 +26,10 @@ export function TestimonialCard({
 					/>
 				))}
 			</div>
-			<p className="flex-1 text-sm text-foreground/80 leading-relaxed min-h-[100px]">
+			<p className="text-foreground/80 min-h-[100px] flex-1 text-sm leading-relaxed">
 				{text}
 			</p>
-			<div className="flex items-center gap-3 mt-2">
+			<div className="mt-2 flex items-center gap-3">
 				<div className="relative h-10 w-10 overflow-hidden rounded-full">
 					<Image
 						src={avatar}
@@ -42,7 +42,7 @@ export function TestimonialCard({
 				</div>
 				<div className="flex flex-col">
 					<span className="text-sm font-semibold">{name}</span>
-					<span className="text-xs text-muted-foreground">
+					<span className="text-muted-foreground text-xs">
 						{role}
 					</span>
 				</div>

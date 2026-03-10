@@ -21,7 +21,10 @@ export default function LandingNavbar() {
 		const handleScroll = () => {
 			setScrolled(window.scrollY > 100);
 		};
+		handleScroll();
+
 		window.addEventListener('scroll', handleScroll);
+
 		return () => window.removeEventListener('scroll', handleScroll);
 	}, []);
 
@@ -98,7 +101,7 @@ export default function LandingNavbar() {
 				<AnimatePresence>
 					{menuOpen && (
 						<motion.div
-							className="grid gap-2 overflow-hidden md:hidden"
+							className="grid gap-2 overflow-hidden min-[819px]:hidden"
 							initial={{ opacity: 0, height: 0, padding: 0 }}
 							animate={{ opacity: 1, height: 368, padding: 16 }}
 							exit={{ opacity: 0, height: 0, padding: 0 }}

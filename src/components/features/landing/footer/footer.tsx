@@ -3,26 +3,26 @@ import { Twitter, Linkedin, Facebook } from 'lucide-react';
 
 const Footer = () => {
 	return (
-		<footer className=" bg-[#F9FAFB] font-sans">
-			<div className="max-w-[1200px] mx-auto bg-white rounded-[32px] border border-gray-100 p-2.5 md:p-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8 shadow-sm">
-				<div className="space-y-6 max-w-sm max-md:text-center max-md:mx-auto">
-					<div className="inline-block px-6 py-2 rounded-full border border-blue-100 bg-blue-50">
-						<span className="text-blue-500 font-semibold text-xl">
+		<footer className="bg-[#F9FAFB] px-2.5">
+			<div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-8 rounded-[32px] border border-gray-100 bg-white p-2.5 md:flex-row md:items-center md:p-12">
+				<div className="max-w-sm space-y-6 max-md:mx-auto max-md:text-center">
+					<div className="inline-block rounded-full border border-blue-100 bg-blue-50 px-6 py-2">
+						<span className="text-xl font-semibold text-blue-500">
 							Flizz
 						</span>
 					</div>
-					<p className="text-gray-600 text-lg leading-relaxed">
+					<p className="text-lg leading-relaxed text-gray-600">
 						Streamline operations, boost productivity, and scale
 						smarter with Flizz.
 					</p>
 				</div>
 
-				<div className="flex flex-col max-md:mx-auto md:items-end gap-4">
+				<div className="flex flex-col gap-4 max-md:mx-auto md:items-end">
 					<div className="flex gap-3">
 						{[Twitter, Linkedin, Facebook].map((Icon, index) => (
 							<div
 								key={index}
-								className="p-2 rounded-lg border border-gray-200 hover:bg-gray-50 cursor-pointer transition-colors"
+								className="cursor-pointer rounded-lg border border-gray-200 p-2 transition-colors hover:bg-gray-50"
 							>
 								<Icon
 									size={20}
@@ -31,23 +31,23 @@ const Footer = () => {
 							</div>
 						))}
 					</div>
-					<div className="text-right space-y-1">
-						<p className="text-gray-900 font-medium">
+					<div className="space-y-1 text-right">
+						<p className="font-medium text-gray-900">
 							hello@Flizzo.com
 						</p>
-						<p className="text-gray-900 font-medium">
+						<p className="font-medium text-gray-900">
 							(123) 456-7890
 						</p>
 					</div>
 				</div>
 			</div>
 
-			<div className="flizz-container mx-auto py-4 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-4 px-4">
+			<div className="flizz-container mx-auto flex flex-col items-center justify-between gap-4 px-4 py-4 text-sm text-gray-500 md:flex-row">
 				<div>
 					Designed
-					<span className="font-semibold "> By </span>
+					<span className="font-semibold"> By </span>
 					<span className="font-semibold text-gray-900"> Flizz </span>
-					<span className="font-semibold "> Developers</span>
+					<span className="font-semibold"> Developers</span>
 				</div>
 
 				<div className="flex items-center gap-4">

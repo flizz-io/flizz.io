@@ -43,14 +43,14 @@ export default function FaqSection() {
 	};
 
 	return (
-		<section className="w-full py-24 bg-white border-t border-gray-100">
+		<section className="w-full border-t border-gray-100 bg-white py-24">
 			<div className="flizz-container">
-				<div className="text-center mb-16">
+				<div className="mb-16 text-center">
 					<motion.h2
 						initial={{ opacity: 0, y: 20 }}
 						whileInView={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.5 }}
-						className="text-3xl md:text-5xl font-semibold text-gray-900 tracking-tight mb-4"
+						className="mb-4 text-3xl font-semibold tracking-tight text-gray-900 md:text-5xl"
 					>
 						Frequently Asked Questions
 					</motion.h2>
@@ -75,7 +75,7 @@ export default function FaqSection() {
 								initial={{ opacity: 0, y: 10 }}
 								whileInView={{ opacity: 1, y: 0 }}
 								viewport={{ once: true }}
-								className={`border rounded-2xl overflow-hidden transition-colors duration-300 ${
+								className={`overflow-hidden rounded-2xl border transition-colors duration-300 ${
 									isOpen
 										? 'border-blue-500 bg-blue-50/30 shadow-sm'
 										: 'border-gray-200 bg-white hover:border-blue-300'
@@ -83,20 +83,20 @@ export default function FaqSection() {
 							>
 								<button
 									onClick={() => toggleAccordion(index)}
-									className="w-full text-left px-6 py-5 flex justify-between items-center focus:outline-none"
+									className="flex w-full items-center justify-between px-6 py-5 text-left focus:outline-none"
 								>
-									<h3
-										className={`text-lg font-medium pr-8 transition-colors duration-300 ${
+									<span
+										className={`pr-8 font-medium transition-colors duration-300 ${
 											isOpen
 												? 'text-blue-700'
 												: 'text-gray-900'
 										}`}
 									>
 										{faq.question}
-									</h3>
+									</span>
 
 									{/* Icon Animation */}
-									<motion.div
+									<motion.span
 										animate={{
 											rotate: isOpen ? 180 : 0,
 											backgroundColor: isOpen
@@ -106,7 +106,7 @@ export default function FaqSection() {
 												? '#ffffff'
 												: '#6b7280'
 										}}
-										className="w-8 h-8 rounded-full flex flex-shrink-0 items-center justify-center"
+										className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full"
 									>
 										<svg
 											width="20"
@@ -120,7 +120,7 @@ export default function FaqSection() {
 										>
 											<polyline points="6 9 12 15 18 9"></polyline>
 										</svg>
-									</motion.div>
+									</motion.span>
 								</button>
 
 								{/* Content Animation */}
@@ -139,7 +139,7 @@ export default function FaqSection() {
 												ease: [0.04, 0.62, 0.23, 0.98]
 											}}
 										>
-											<div className="px-6 pb-6 text-gray-600 leading-relaxed pt-2 border-t border-blue-100/50">
+											<div className="border-t border-blue-100/50 px-6 pt-2 pb-6 leading-relaxed text-gray-600">
 												{faq.answer}
 											</div>
 										</motion.div>

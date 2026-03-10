@@ -2,24 +2,24 @@
 
 export default function FinalCtaSection() {
 	return (
-		<section className="w-full py-24 bg-gray-50 border-t border-gray-100">
+		<section className="w-full border-t border-gray-100 bg-gray-50 py-24">
 			<div className="flizz-container">
-				<div className="flex flex-col lg:flex-row gap-16 items-center lg:items-start bg-white rounded-3xl p-8 md:p-12 shadow-[0_8px_30px_rgba(0,0,0,0.04)] border border-gray-100">
+				<div className="items-center gap-16 rounded-3xl border border-gray-100 bg-white p-4 shadow-[0_8px_30px_rgba(0,0,0,0.04)] md:p-12 lg:flex lg:items-start">
 					{/* Left Content Column */}
-					<div className="w-full lg:w-1/2 flex flex-col justify-center">
-						<div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 mb-6 w-fit">
-							<span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+					<div className="flex w-full flex-col justify-center p-4 lg:w-1/2">
+						<div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-4 py-1.5">
+							<span className="h-2 w-2 animate-pulse rounded-full bg-blue-500"></span>
 							<span className="text-sm font-medium text-blue-700">
 								Currently accepting new projects
 							</span>
 						</div>
 
-						<h2 className="text-3xl md:text-5xl font-semibold text-gray-900 tracking-tight leading-tight mb-6">
+						<h2 className="mb-6 text-3xl leading-tight font-semibold tracking-tight text-gray-900 md:text-5xl">
 							Ready to Build Technology That Actually Works for
 							Your Business?
 						</h2>
 
-						<p className="text-lg text-gray-600 mb-10 leading-relaxed">
+						<p className="mb-10 text-lg leading-relaxed text-gray-600">
 							Whether you&apos;re launching something new, scaling
 							what&apos;s working, or fixing what&apos;s broken
 							&mdash; let&apos;s talk about how we can help you
@@ -36,7 +36,7 @@ export default function FinalCtaSection() {
 									key={i}
 									className="flex items-start gap-4"
 								>
-									<div className="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-green-100 flex items-center justify-center">
+									<div className="mt-1 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100">
 										<svg
 											width="14"
 											height="14"
@@ -50,7 +50,7 @@ export default function FinalCtaSection() {
 											<polyline points="20 6 9 17 4 12"></polyline>
 										</svg>
 									</div>
-									<span className="text-base text-gray-700 font-medium">
+									<span className="text-base font-medium text-gray-700">
 										{perk}
 									</span>
 								</div>
@@ -59,16 +59,16 @@ export default function FinalCtaSection() {
 					</div>
 
 					{/* Right Form Column */}
-					<div className="w-full lg:w-1/2 mt-8 lg:mt-0">
-						<div className="bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-200">
-							<h3 className="text-xl font-semibold text-gray-900 mb-6">
+					<div className="mt-8 w-full lg:mt-0 lg:w-1/2">
+						<div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 md:p-8">
+							<h3 className="mb-6 text-xl font-semibold text-gray-900">
 								Request a Discovery Call
 							</h3>
 							<form
 								className="flex flex-col gap-4"
 								onSubmit={(e) => e.preventDefault()}
 							>
-								<div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+								<div className="grid grid-cols-1 gap-4 md:grid-cols-2">
 									<div className="flex flex-col gap-1.5">
 										<label
 											htmlFor="firstName"
@@ -80,7 +80,7 @@ export default function FinalCtaSection() {
 											id="firstName"
 											type="text"
 											placeholder="John"
-											className="w-full bg-white px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-hidden transition-all"
+											className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 outline-hidden transition-all focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
 										/>
 									</div>
 									<div className="flex flex-col gap-1.5">
@@ -94,7 +94,7 @@ export default function FinalCtaSection() {
 											id="lastName"
 											type="text"
 											placeholder="Doe"
-											className="w-full bg-white px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-hidden transition-all"
+											className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 outline-hidden transition-all focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
 										/>
 									</div>
 								</div>
@@ -110,7 +110,7 @@ export default function FinalCtaSection() {
 										id="workEmail"
 										type="email"
 										placeholder="john@company.com"
-										className="w-full bg-white px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-hidden transition-all"
+										className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 outline-hidden transition-all focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
 									/>
 								</div>
 
@@ -125,14 +125,14 @@ export default function FinalCtaSection() {
 										id="project"
 										rows={4}
 										placeholder="I need help with..."
-										className="w-full bg-white px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-hidden transition-all resize-none"
+										className="w-full resize-none rounded-lg border border-gray-300 bg-white px-4 py-3 outline-hidden transition-all focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
 									></textarea>
 								</div>
 
-								<button className="w-full mt-2 bg-blue-600 hover:bg-blue-700 text-white font-medium py-4 px-6 rounded-lg text-lg transition-colors shadow-sm shadow-blue-600/20">
+								<button className="mt-2 w-full rounded-lg bg-blue-600 px-6 py-4 text-lg font-medium text-white shadow-sm shadow-blue-600/20 transition-colors hover:bg-blue-700">
 									Submit Request
 								</button>
-								<p className="text-xs text-center text-gray-500 mt-2">
+								<p className="mt-2 text-center text-xs text-gray-500">
 									By submitting, you agree to our privacy
 									policy. No spam, ever.
 								</p>
