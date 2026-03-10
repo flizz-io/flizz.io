@@ -1,4 +1,5 @@
 'use client';
+import { MenuIcon, XIcon } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useState, useEffect } from 'react';
 
@@ -38,20 +39,18 @@ export default function LandingNavbar() {
 	}, []);
 
 	return (
-		<>
+		<div className="fixed top-2 z-50 w-full px-2 transition-[top,padding] duration-400 md:top-4 md:px-4">
 			{/* Desktop Navbar */}
 			<div
-				className={`fixed top-7 left-1/2 -translate-x-1/2 z-10 transition-all duration-600 w-full max-md:hidden px-2.5
-${
-	scrolled || isSmallScreen
-		? 'max-w-200 bg-white/20 shadow-lg backdrop-blur-lg  rounded-full  py-1.5 '
-		: 'max-w-300 '
-}
-`}
+				className={`mx-auto w-full border px-2 transition-all duration-600 max-[820px]:hidden ${
+					scrolled || isSmallScreen
+						? 'max-w-200 rounded-full border-white bg-white/60 py-2 shadow-lg/4 backdrop-blur-lg'
+						: 'max-w-300 border-transparent'
+				} `}
 			>
-				<div className="flex justify-between items-center w-full">
+				<div className="flex w-full items-center justify-between">
 					{/* Logo */}
-					<h1 className="px-5 py-2 bg-transparent text-[#3b82f6] text-[17px] font-normal tracking-wide rounded-full border border-blue-200 backdrop-blur-sm">
+					<h1 className="rounded-full border border-blue-200 bg-transparent px-5 py-2 text-[17px] font-normal tracking-wide text-[#3b82f6] backdrop-blur-sm">
 						Flizz
 					</h1>
 
@@ -61,111 +60,69 @@ ${
 							<a
 								key={l.id}
 								href={l.href}
-								className="group relative px-3.5 py-1.5 isolate"
+								className="group relative isolate px-3.5 py-1.5"
 							>
 								{l.text}
-								<span className="absolute inset-0 bg-white rounded-full -z-1 shadow-md scale-90 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-[scale,opacity] duration-300 will-change-[scale,opacity] text-[13px]" />
+								<span className="absolute inset-0 -z-1 scale-90 rounded-full bg-white text-[13px] opacity-0 shadow-md transition-[scale,opacity] duration-300 will-change-[scale,opacity] group-hover:scale-100 group-hover:opacity-100" />
 							</a>
 						))}
 					</div>
 
 					{/* Desktop Button */}
-					<motion.button
-						className="bg-white p-1 shadow rounded-full cursor-pointer"
-						initial="initial"
-						whileHover="hover"
-					>
-						<motion.span
-							className="block px-4 py-1.5 font-semibold rounded-full"
-							variants={{
-								initial: { backgroundColor: '#ffffff' },
-								hover: { backgroundColor: '#eeeeee' }
-							}}
-							transition={{ duration: 0.3, ease: 'easeInOut' }}
-						>
+					<button className="rounded-full bg-white p-1 shadow-lg/4">
+						<span className="block rounded-full px-4 py-1.5 font-semibold transition-colors duration-500 hover:bg-neutral-100">
 							Book a Call
-						</motion.span>
-					</motion.button>
+						</span>
+					</button>
 				</div>
 			</div>
 
 			{/* Mobile Navbar */}
-			<div className="fixed top-5 left-0 w-full bg-white/20 shadow-lg  backdrop-blur-lg rounded-full px-2 py-1.5 flex justify-between items-center md:hidden z-50 ">
-				<h1 className="px-5 py-2 bg-transparent text-[#3b82f6] text-[17px] font-normal tracking-wide rounded-full border border-blue-200 backdrop-blur-sm">
-					Flizz
-				</h1>
-				<button
-					className="bg-white shadow text-2xl font-bold h-10 w-10 rounded-full "
-					onClick={() => setMenuOpen(!menuOpen)}
-				>
-					{menuOpen ? '✕' : '☰'}
-				</button>
-			</div>
-
-			<AnimatePresence>
-				{menuOpen && (
-					<motion.div
-						className="fixed top-16 left-0 w-full bg-white shadow-md flex flex-col gap-2 p-4 md:hidden z-40 overflow-hidden"
-						initial="hidden"
-						animate="visible"
-						exit="hidden"
-						variants={{
-							hidden: { opacity: 0, y: -30 },
-							visible: {
-								opacity: 1,
-								y: 0,
-								transition: {
-									duration: 0.45,
-									ease: 'easeOut',
-									when: 'beforeChildren',
-									staggerChildren: 0.12
-								}
-							}
-						}}
+			<div className="z-50 mx-auto w-full rounded-[28px] border border-white bg-white/40 px-2 py-1.5 shadow-lg/4 backdrop-blur-lg min-[819px]:hidden">
+				<div className="flex items-center justify-between">
+					<h1 className="rounded-full border border-blue-200 bg-transparent px-5 py-2 text-[17px] font-normal tracking-wide text-[#3b82f6] backdrop-blur-sm">
+						Flizz
+					</h1>
+					<button
+						className="grid h-10 w-10 place-items-center rounded-full bg-white text-2xl font-bold"
+						onClick={() => setMenuOpen(!menuOpen)}
 					>
-						{links.map((l) => (
-							<motion.a
-								key={l.id}
-								href={l.href}
-								className="px-3 py-2 rounded-md hover:bg-gray-200 transition-colors"
-								// onClick={() => setMenuOpen(false)}
-								variants={{
-									hidden: { opacity: 0, y: -12 },
-									visible: {
-										opacity: 1,
-										y: 0,
-										transition: {
-											type: 'spring',
-											stiffness: 120,
-											damping: 14
-										}
-									}
-								}}
-							>
-								{l.text}
-							</motion.a>
-						))}
+						{menuOpen ? (
+							<XIcon className="size-5" />
+						) : (
+							<MenuIcon className="size-5" />
+						)}
+					</button>
+				</div>
 
-						<motion.button
-							className="mt-2 px-5 py-2 bg-[#73b9fd] text-white rounded-full shadow-md"
-							variants={{
-								hidden: { opacity: 0, y: -12 },
-								visible: {
-									opacity: 1,
-									y: 0,
-									transition: {
-										type: 'spring',
-										stiffness: 120,
-										damping: 14
-									}
-								}
-							}}
+				<AnimatePresence>
+					{menuOpen && (
+						<motion.div
+							className="grid gap-2 overflow-hidden md:hidden"
+							initial={{ opacity: 0, height: 0, padding: 0 }}
+							animate={{ opacity: 1, height: 368, padding: 16 }}
+							exit={{ opacity: 0, height: 0, padding: 0 }}
+							transition={{ duration: 0.5 }}
 						>
-							Book a Call
-						</motion.button>
-					</motion.div>
-				)}
-			</AnimatePresence>
-		</>
+							{links.map((l) => (
+								<a
+									key={l.id}
+									href={l.href}
+									className="mx-auto w-fit px-3 py-2"
+								>
+									{l.text}
+								</a>
+							))}
+
+							<button className="mx-auto w-fit rounded-full bg-white p-1 shadow-lg/4">
+								<span className="block rounded-full px-6 py-1.5 font-semibold transition-colors duration-500 hover:bg-neutral-100">
+									Book a Call
+								</span>
+							</button>
+						</motion.div>
+					)}
+				</AnimatePresence>
+			</div>
+		</div>
 	);
 }
