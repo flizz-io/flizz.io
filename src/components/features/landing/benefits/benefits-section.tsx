@@ -39,7 +39,7 @@ export default function BenefitsSection() {
 	];
 
 	return (
-		<section className="w-full py-24 bg-gray-900 text-white relative overflow-hidden">
+		<section className="relative w-full overflow-hidden py-24">
 			{/* Decorative grid pattern background */}
 			<div
 				className="absolute inset-0 z-0 opacity-[0.03]"
@@ -50,25 +50,25 @@ export default function BenefitsSection() {
 				}}
 			></div>
 
-			<div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
-				<div className="flex flex-col mb-16 max-w-2xl">
-					<h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-white mb-6 leading-tight">
+			<div className="flizz-container relative z-10 mx-auto">
+				<div className="mb-16 flex max-w-2xl flex-col">
+					<h2 className="mb-6 text-3xl leading-tight font-semibold tracking-tight md:text-5xl">
 						We Create Solutions That{' '}
 						<span className="text-blue-400">Actually Work.</span>
 					</h2>
-					<p className="text-gray-400 text-lg">
+					<p className="text-lg text-gray-600">
 						We focus on the outcomes that define the success of your
 						business.
 					</p>
 				</div>
 
-				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-x-12 md:gap-y-16 mt-8">
+				<div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-x-12 md:gap-y-16 lg:grid-cols-3">
 					{benefits.map((b, i) => (
 						<div
 							key={i}
-							className="flex flex-col gap-4 group"
+							className="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-slate-50/50 p-4"
 						>
-							<div className="w-12 h-12 rounded-xl bg-gray-800 border border-gray-700 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-500 transition-colors">
+							<div className="flex size-12 items-center justify-center rounded-xl border border-gray-200 bg-gray-100 text-blue-400 transition-colors group-hover:border-blue-400 group-hover:bg-blue-400 group-hover:text-white">
 								<svg
 									width="24"
 									height="24"
@@ -83,10 +83,10 @@ export default function BenefitsSection() {
 								</svg>
 							</div>
 							<div>
-								<h3 className="text-xl font-medium text-white mb-2">
+								<h3 className="mb-2 text-xl font-medium">
 									{b.title}
 								</h3>
-								<p className="text-gray-400 text-sm md:text-base leading-relaxed">
+								<p className="text-sm leading-relaxed text-gray-600 md:text-base">
 									{b.desc}
 								</p>
 							</div>

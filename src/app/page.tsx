@@ -1,4 +1,4 @@
-import { LandingHome } from '@/components/features/landing';
+import { LandingHome } from '@/components/features';
 
 const HomePage = () => {
 	return (

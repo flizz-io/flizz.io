@@ -1,28 +1,28 @@
 export default function PortfolioSection() {
 	return (
-		<section className="w-full py-24 bg-white">
-			<div className="max-w-7xl mx-auto px-4 md:px-8 text-center flex flex-col items-center">
-				<span className="text-sm font-bold tracking-wider text-blue-600 uppercase mb-4">
+		<section className="w-full bg-white py-24">
+			<div className="flizz-container mx-auto flex flex-col items-center text-center">
+				<span className="mb-4 text-sm font-bold tracking-wider text-blue-600 uppercase">
 					Portfolio
 				</span>
-				<h2 className="text-3xl md:text-5xl font-semibold text-gray-900 tracking-tight mb-8">
+				<h2 className="mb-16 text-3xl font-semibold tracking-tight text-gray-900 md:text-5xl">
 					Real Projects, Real Impact
 				</h2>
 
 				{/* Empty placeholder boxes for future case studies */}
-				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full opacity-60">
-					<div className="w-full h-64 bg-gray-100 rounded-2xl flex items-center justify-center border border-gray-200 border-dashed">
-						<span className="text-gray-400 font-medium">
+				<div className="grid w-full grid-cols-1 gap-6 opacity-60 md:grid-cols-2 lg:grid-cols-3">
+					<div className="flex h-64 w-full items-center justify-center rounded-2xl border border-dashed border-gray-200 bg-gray-100">
+						<span className="font-medium text-gray-400">
 							Case Study Coming Soon
 						</span>
 					</div>
-					<div className="w-full h-64 bg-gray-100 rounded-2xl flex items-center justify-center border border-gray-200 border-dashed">
-						<span className="text-gray-400 font-medium">
+					<div className="flex h-64 w-full items-center justify-center rounded-2xl border border-dashed border-gray-200 bg-gray-100">
+						<span className="font-medium text-gray-400">
 							Case Study Coming Soon
 						</span>
 					</div>
-					<div className="w-full h-64 bg-gray-100 rounded-2xl flex items-center justify-center border border-gray-200 border-dashed hidden lg:flex">
-						<span className="text-gray-400 font-medium">
+					<div className="flex hidden h-64 w-full items-center justify-center rounded-2xl border border-dashed border-gray-200 bg-gray-100 lg:flex">
+						<span className="font-medium text-gray-400">
 							Case Study Coming Soon
 						</span>
 					</div>

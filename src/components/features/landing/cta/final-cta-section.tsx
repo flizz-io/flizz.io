@@ -2,7 +2,7 @@
 
 export default function FinalCtaSection() {
 	return (
-		<section className="w-full border-t border-gray-100 bg-gray-50 py-24">
+		<section className="w-full py-24">
 			<div className="flizz-container">
 				<div className="items-center gap-16 rounded-3xl border border-gray-100 bg-white p-4 shadow-[0_8px_30px_rgba(0,0,0,0.04)] md:p-12 lg:flex lg:items-start">
 					{/* Left Content Column */}

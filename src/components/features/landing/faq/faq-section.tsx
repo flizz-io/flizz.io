@@ -43,8 +43,8 @@ export default function FaqSection() {
 	};
 
 	return (
-		<section className="w-full border-t border-gray-100 bg-white py-24">
-			<div className="flizz-container">
+		<section className="w-full py-24">
+			<div className="flizz-container mx-auto">
 				<div className="mb-16 text-center">
 					<motion.h2
 						initial={{ opacity: 0, y: 20 }}

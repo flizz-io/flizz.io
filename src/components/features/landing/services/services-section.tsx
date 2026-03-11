@@ -16,7 +16,7 @@ export default function ServicesSection() {
 	return (
 		<section
 			ref={containerRef}
-			className="relative w-full bg-[#f8f9fa] py-32"
+			className="relative w-full py-32"
 		>
 			<div className="mx-auto max-w-7xl px-4 md:px-8">
 				{/* Section Header */}
@@ -64,7 +64,7 @@ export default function ServicesSection() {
 				</div>
 
 				{/* Empty spacer so the last card has room to scroll */}
-				<div className="h-[20vh]"></div>
+				{/* <div className="h-[20vh]"></div> */}
 			</div>
 		</section>
 	);

@@ -1,13 +1,13 @@
 export default function ProblemSection() {
 	return (
-		<section className="w-full py-24 bg-white border-b border-gray-100">
-			<div className="flizz-container mx-auto ">
+		<section className="w-full py-24">
+			<div className="flizz-container mx-auto">
 				{/* Section Header */}
-				<div className="flex flex-col items-center text-center mb-16 max-w-3xl mx-auto">
-					<span className="text-sm font-bold tracking-wider text-red-500 uppercase mb-4">
+				<div className="mx-auto mb-16 flex max-w-3xl flex-col items-center text-center">
+					<span className="mb-4 text-sm font-bold tracking-wider text-red-500 uppercase">
 						The Problem
 					</span>
-					<h2 className="text-3xl md:text-5xl font-semibold text-gray-900 tracking-tight mb-6 leading-tight">
+					<h2 className="mb-6 text-3xl leading-tight font-semibold tracking-tight text-gray-900 md:text-5xl">
 						Is This How You&apos;re Building Your Digital Solutions?
 					</h2>
 					<p className="text-lg text-gray-600">
@@ -17,10 +17,10 @@ export default function ProblemSection() {
 				</div>
 
 				{/* 3 Columns Pain Points */}
-				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+				<div className="mb-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 					{/* Card 1 */}
-					<div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-gray-200 transition-colors">
-						<div className="w-12 h-12 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center mb-6">
+					<div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 transition-colors hover:border-gray-200">
+						<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-100 bg-white shadow-sm">
 							<svg
 								width="24"
 								height="24"
@@ -47,10 +47,10 @@ export default function ProblemSection() {
 								></line>
 							</svg>
 						</div>
-						<h3 className="text-xl font-semibold text-gray-900 mb-3">
+						<h3 className="mb-3 text-xl font-semibold text-gray-900">
 							Generic off-the-shelf tools that don&apos;t fit
 						</h3>
-						<p className="text-gray-600 leading-relaxed text-[15px]">
+						<p className="text-[15px] leading-relaxed text-gray-600">
 							You&apos;re forcing your unique processes into rigid
 							templates. Manual workarounds everywhere. Features
 							you pay for but never use. Missing the exact
@@ -59,8 +59,8 @@ export default function ProblemSection() {
 					</div>
 
 					{/* Card 2 */}
-					<div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-gray-200 transition-colors">
-						<div className="w-12 h-12 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center mb-6">
+					<div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 transition-colors hover:border-gray-200">
+						<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-100 bg-white shadow-sm">
 							<svg
 								width="24"
 								height="24"
@@ -81,10 +81,10 @@ export default function ProblemSection() {
 								<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
 							</svg>
 						</div>
-						<h3 className="text-xl font-semibold text-gray-900 mb-3">
+						<h3 className="mb-3 text-xl font-semibold text-gray-900">
 							Unreliable freelancers and scattered contractors
 						</h3>
-						<p className="text-gray-600 leading-relaxed text-[15px]">
+						<p className="text-[15px] leading-relaxed text-gray-600">
 							No one owns the full picture. Communication breaks
 							down between specialists. Code quality is
 							inconsistent. You&apos;re spending more time
@@ -93,8 +93,8 @@ export default function ProblemSection() {
 					</div>
 
 					{/* Card 3 */}
-					<div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-gray-200 transition-colors">
-						<div className="w-12 h-12 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center mb-6">
+					<div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 transition-colors hover:border-gray-200">
+						<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-100 bg-white shadow-sm">
 							<svg
 								width="24"
 								height="24"
@@ -113,10 +113,10 @@ export default function ProblemSection() {
 								<polyline points="12 6 12 12 16 14"></polyline>
 							</svg>
 						</div>
-						<h3 className="text-xl font-semibold text-gray-900 mb-3">
+						<h3 className="mb-3 text-xl font-semibold text-gray-900">
 							Slow-moving agencies or internal teams
 						</h3>
-						<p className="text-gray-600 leading-relaxed text-[15px]">
+						<p className="text-[15px] leading-relaxed text-gray-600">
 							Months of meetings. Endless scope discussions. By
 							the time something ships, requirements have changed.
 							Technical debt piles up because &quot;we&apos;ll fix
@@ -126,8 +126,8 @@ export default function ProblemSection() {
 				</div>
 
 				{/* The Real Cost Banner */}
-				<div className="bg-red-50 border border-red-100 rounded-2xl p-8 md:p-10 text-center max-w-5xl mx-auto flex flex-col items-center">
-					<div className="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4">
+				<div className="mx-auto flex max-w-5xl flex-col items-center rounded-2xl border border-red-100 bg-red-50 p-8 text-center md:p-10">
+					<div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-red-600">
 						<svg
 							width="24"
 							height="24"
@@ -153,10 +153,10 @@ export default function ProblemSection() {
 							></line>
 						</svg>
 					</div>
-					<h3 className="text-2xl font-bold text-gray-900 mb-4">
+					<h3 className="mb-4 text-2xl font-bold text-gray-900">
 						The Real Cost
 					</h3>
-					<p className="text-lg text-gray-700 leading-relaxed max-w-3xl">
+					<p className="max-w-3xl text-lg leading-relaxed text-gray-700">
 						Technology that holds you back instead of moving you
 						forward. Competitive advantages you can&apos;t capture.
 						Growth opportunities you can&apos;t pursue. Teams

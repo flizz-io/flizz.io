@@ -8,8 +8,9 @@ import { PortfolioSection } from './portfolio';
 import { BenefitsSection } from './benefits';
 import { FaqSection } from './faq';
 import { FinalCtaSection } from './cta';
-import Footer from './footer/footer';
-import { USPSection } from './ups/ups-section';
+import { USPSection } from './ups';
+import { Brand } from './brand';
+import { Footer } from './footer';
 
 export default function LandingHome() {
 	return (
@@ -17,6 +18,7 @@ export default function LandingHome() {
 			<Navbar />
 			<HeroSection />
 			<USPSection />
+			<Brand />
 			<ProblemSection />
 			<ProcessSection />
 			<ServicesSection />

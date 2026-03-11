@@ -3,11 +3,11 @@ import { processData } from './process-data';
 
 export default function ProcessSection() {
 	return (
-		<section className="w-full py-24 bg-[#fafafa]">
+		<section className="w-full py-24">
 			<div className="flizz-container mx-auto">
 				{/* Header */}
-				<div className="flex flex-col items-center text-center mb-16">
-					<div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-gray-200 shadow-sm mb-6">
+				<div className="mb-16 flex flex-col items-center text-center">
+					<div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-4 py-1.5 shadow-sm">
 						<svg
 							width="14"
 							height="14"
@@ -41,11 +41,11 @@ export default function ProcessSection() {
 						</span>
 					</div>
 
-					<h2 className="text-3xl md:text-5xl font-semibold text-gray-900 tracking-tight mb-4 leading-tight">
+					<h2 className="mb-4 text-3xl leading-tight font-semibold tracking-tight text-gray-900 md:text-5xl">
 						Our Solution Process
 					</h2>
 
-					<p className="text-lg text-gray-600 max-w-2xl">
+					<p className="max-w-2xl text-lg text-gray-600">
 						We don&apos;t just build software. We engineer
 						predictable success through a transparent, iterative
 						process.
@@ -53,7 +53,7 @@ export default function ProcessSection() {
 				</div>
 
 				{/* Cards Grid */}
-				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+				<div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 					{processData.map((step) => (
 						<ProcessCard
 							key={step.id}

@@ -29,8 +29,8 @@ export const USPSection = () => {
 
 	return (
 		<section className="bg-white py-16 dark:bg-slate-950">
-			<div className="mx-auto max-w-6xl px-6">
-				<h2 className="mb-10 text-center text-2xl font-bold text-slate-900 md:text-left md:text-3xl dark:text-white">
+			<div className="flizz-container mx-auto">
+				<h2 className="mb-10 text-center text-2xl font-bold text-slate-900 md:text-3xl dark:text-white">
 					3 Key USPs / Objections
 				</h2>
 

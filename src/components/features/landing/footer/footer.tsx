@@ -1,15 +1,18 @@
-import React from 'react';
 import { Twitter, Linkedin, Facebook } from 'lucide-react';
+import Link from 'next/link';
 
 const Footer = () => {
 	return (
-		<footer className="bg-[#F9FAFB] px-2.5">
+		<footer className="px-2.5">
 			<div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-8 rounded-[32px] border border-gray-100 bg-white p-2.5 md:flex-row md:items-center md:p-12">
 				<div className="max-w-sm space-y-6 max-md:mx-auto max-md:text-center">
 					<div className="inline-block rounded-full border border-blue-100 bg-blue-50 px-6 py-2">
-						<span className="text-xl font-semibold text-blue-500">
+						<Link
+							href={'/'}
+							className="text-xl font-semibold text-blue-500"
+						>
 							Flizz
-						</span>
+						</Link>
 					</div>
 					<p className="text-lg leading-relaxed text-gray-600">
 						Streamline operations, boost productivity, and scale
