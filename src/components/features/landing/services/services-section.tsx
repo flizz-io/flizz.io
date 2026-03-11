@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { useScroll } from 'motion/react';
 
 import { servicesData } from './services-data';
-import { ServiceCard } from './service-card-2.0';
+import { ServiceCard } from './service-card';
 
 export default function ServicesSection() {
 	const containerRef = useRef<HTMLDivElement>(null);
