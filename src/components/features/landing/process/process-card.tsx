@@ -16,34 +16,34 @@ export default function ProcessCard({
 	illustration
 }: ProcessCardProps) {
 	return (
-		<div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-[0_2px_20px_-10px_rgba(0,0,0,0.05)] w-full flex flex-col items-center">
-			<div className="w-full flex justify-between items-center mb-4">
-				<span className="text-[#3b82f6] text-xl font-medium">
+		<div className="flex w-full flex-col items-center rounded-2xl border border-gray-100 bg-white p-6 shadow-[0_2px_20px_-10px_rgba(0,0,0,0.05)]">
+			<div className="mb-4 flex w-full items-center justify-between">
+				<span className="text-xl font-medium text-[#3b82f6]">
 					{number}
 				</span>
-				<div className="flex flex-col gap-1 w-5 cursor-pointer">
-					<div className="w-full h-0.5 bg-blue-200 rounded-full"></div>
-					<div className="w-full h-0.5 bg-blue-200 rounded-full"></div>
-					<div className="w-full h-0.5 bg-blue-200 rounded-full"></div>
+				<div className="flex w-5 cursor-pointer flex-col gap-1">
+					<div className="h-0.5 w-full rounded-full bg-blue-200"></div>
+					<div className="h-0.5 w-full rounded-full bg-blue-200"></div>
+					<div className="h-0.5 w-full rounded-full bg-blue-200"></div>
 				</div>
 			</div>
 
-			<div className="w-full bg-[#f8fbff] rounded-2xl h-48 mb-6 overflow-hidden relative flex items-center justify-center border border-gray-50">
+			<div className="relative mb-6 flex h-48 w-full items-center justify-center overflow-hidden rounded-2xl border border-gray-50 bg-[#f8fbff]">
 				{illustration}
 			</div>
 
 			<div className="w-full">
-				<h3 className="text-xl font-medium text-gray-900 mb-2">
+				<h3 className="mb-2 text-xl font-medium text-gray-900">
 					{title}
 				</h3>
-				<p className="text-gray-500 text-[15px] leading-relaxed mb-4">
+				<p className="mb-4 text-[15px] leading-relaxed text-gray-500">
 					{description}
 				</p>
-				<div className="pt-4 border-t border-gray-100 mt-auto">
-					<p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">
+				<div className="mt-auto border-t border-gray-100 pt-4">
+					<p className="mb-1 text-xs font-semibold tracking-wider text-gray-400 uppercase">
 						What You Get
 					</p>
-					<p className="text-[14px] text-gray-700 font-medium">
+					<p className="text-[14px] font-medium text-gray-700">
 						{whatYouGet}
 					</p>
 				</div>

@@ -95,36 +95,36 @@ export default function PricingCard({
 	const price = isYearly ? yearlyPrice : monthlyPrice;
 
 	return (
-		<div className="bg-white rounded-[32px] border border-gray-100/80 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_40px_rgb(0,0,0,0.08)] transition-all duration-300 w-full flex flex-col h-full relative overflow-hidden p-2.5">
+		<div className="relative flex h-full w-full flex-col overflow-hidden rounded-[32px] border border-gray-100/80 bg-white p-2.5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 hover:shadow-[0_8px_40px_rgb(0,0,0,0.08)]">
 			{/* Top Section */}
-			<div className="border border-gray-100/80 rounded-[24px] p-6 mb-8">
-				<div className="flex justify-between items-center mb-6">
-					<h3 className="text-[17px] text-gray-800 tracking-tight">
+			<div className="mb-8 rounded-[24px] border border-gray-100/80 p-6">
+				<div className="mb-6 flex items-center justify-between">
+					<h3 className="text-[17px] tracking-tight text-gray-800">
 						{name}
 					</h3>
 					{isPopular && (
-						<span className="bg-[#f0f5ff] text-blue-600 text-[13px] font-medium px-3 py-1.5 rounded-full">
+						<span className="rounded-full bg-[#f0f5ff] px-3 py-1.5 text-[13px] font-medium text-blue-600">
 							Most popular
 						</span>
 					)}
 				</div>
 
-				<div className="flex items-baseline gap-1.5 mb-5">
+				<div className="mb-5 flex items-baseline gap-1.5">
 					<span className="text-[40px] font-normal tracking-tight text-gray-900">
 						${price}
 					</span>
 					<span className="text-[14px] text-gray-500">/month</span>
 				</div>
 
-				<p className="text-gray-500 text-[15px] leading-relaxed mb-0 h-12">
+				<p className="mb-0 h-12 text-[15px] leading-relaxed text-gray-500">
 					{description}
 				</p>
 			</div>
 
 			{/* Bottom Section */}
-			<div className="px-6 flex-1 flex flex-col justify-between pb-6">
+			<div className="flex flex-1 flex-col justify-between px-6 pb-6">
 				<div>
-					<h4 className="text-[14px] text-gray-700 mb-5">
+					<h4 className="mb-5 text-[14px] text-gray-700">
 						What&apos;s included:
 					</h4>
 					<ul className="flex flex-col gap-4">
@@ -134,7 +134,7 @@ export default function PricingCard({
 								className="flex items-start gap-3 text-[14.5px] text-gray-600"
 							>
 								<svg
-									className="w-[18px] h-[18px] text-[#5b8def] shrink-0 mt-0.5"
+									className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#5b8def]"
 									viewBox="0 0 24 24"
 									fill="none"
 									stroke="currentColor"
@@ -151,7 +151,7 @@ export default function PricingCard({
 					</ul>
 				</div>
 
-				<button className="w-full mt-10 bg-[#2563eb] hover:bg-blue-600 text-white text-[15px] font-medium py-3.5 rounded-full transition-colors">
+				<button className="mt-10 w-full rounded-full bg-[#2563eb] py-3.5 text-[15px] font-medium text-white transition-colors hover:bg-blue-600">
 					Get started
 				</button>
 			</div>
