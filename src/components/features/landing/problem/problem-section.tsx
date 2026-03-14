@@ -1,3 +1,5 @@
+import { Card } from '@/components/ui/card';
+
 export default function ProblemSection() {
 	return (
 		<section className="w-full py-24">
@@ -19,7 +21,7 @@ export default function ProblemSection() {
 				{/* 3 Columns Pain Points */}
 				<div className="mb-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 					{/* Card 1 */}
-					<div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 transition-colors hover:border-gray-200">
+					<Card className="p-4">
 						<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-100 bg-white shadow-sm">
 							<svg
 								width="24"
@@ -56,10 +58,10 @@ export default function ProblemSection() {
 							you pay for but never use. Missing the exact
 							capabilities you actually need.
 						</p>
-					</div>
+					</Card>
 
 					{/* Card 2 */}
-					<div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 transition-colors hover:border-gray-200">
+					<Card className="p-4">
 						<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-100 bg-white shadow-sm">
 							<svg
 								width="24"
@@ -90,10 +92,10 @@ export default function ProblemSection() {
 							inconsistent. You&apos;re spending more time
 							managing than building.
 						</p>
-					</div>
+					</Card>
 
 					{/* Card 3 */}
-					<div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 transition-colors hover:border-gray-200">
+					<Card className="p-4">
 						<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-100 bg-white shadow-sm">
 							<svg
 								width="24"
@@ -122,11 +124,11 @@ export default function ProblemSection() {
 							Technical debt piles up because &quot;we&apos;ll fix
 							it later.&quot;
 						</p>
-					</div>
+					</Card>
 				</div>
 
 				{/* The Real Cost Banner */}
-				<div className="mx-auto flex max-w-5xl flex-col items-center rounded-2xl border border-red-100 bg-red-50 p-8 text-center md:p-10">
+				<Card className="mx-auto flex max-w-5xl flex-col items-center rounded-2xl border border-red-100 bg-red-50 p-8 text-center md:p-10">
 					<div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-red-600">
 						<svg
 							width="24"
@@ -162,7 +164,7 @@ export default function ProblemSection() {
 						Growth opportunities you can&apos;t pursue. Teams
 						frustrated by tools that make work harder, not easier.
 					</p>
-				</div>
+				</Card>
 			</div>
 		</section>
 	);

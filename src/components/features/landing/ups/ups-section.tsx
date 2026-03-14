@@ -1,6 +1,8 @@
 import React from 'react';
 import { ShieldCheck, CalendarClock, Zap } from 'lucide-react';
 
+import { Card } from '@/components/ui/card';
+
 interface USPProps {
 	description: string;
 	icon: React.ReactNode;
@@ -36,15 +38,15 @@ export const USPSection = () => {
 
 				<div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 					{features.map((feature, index) => (
-						<div
+						<Card
 							key={index}
-							className="flex gap-4 rounded-2xl border border-slate-100 bg-slate-50/50 p-6 transition-colors duration-300 hover:border-blue-500/50 dark:border-slate-800 dark:bg-slate-900/50"
+							className="p-6"
 						>
 							<div className="shrink-0">{feature.icon}</div>
 							<p className="text-lg leading-snug font-medium text-slate-700 dark:text-slate-300">
 								{feature.description}
 							</p>
-						</div>
+						</Card>
 					))}
 				</div>
 			</div>

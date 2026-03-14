@@ -1,5 +1,7 @@
 import { ReactNode } from 'react';
 
+import { Card } from '@/components/ui/card';
+
 export interface ProcessCardProps {
 	number: string;
 	title: string;
@@ -16,15 +18,15 @@ export default function ProcessCard({
 	illustration
 }: ProcessCardProps) {
 	return (
-		<div className="flex w-full flex-col items-center rounded-2xl border border-gray-100 bg-white p-6 shadow-[0_2px_20px_-10px_rgba(0,0,0,0.05)]">
+		<Card className="flex w-full flex-col items-center rounded-2xl p-6">
 			<div className="mb-4 flex w-full items-center justify-between">
-				<span className="text-xl font-medium text-[#3b82f6]">
+				<span className="text-primary text-xl font-medium">
 					{number}
 				</span>
 				<div className="flex w-5 cursor-pointer flex-col gap-1">
-					<div className="h-0.5 w-full rounded-full bg-blue-200"></div>
-					<div className="h-0.5 w-full rounded-full bg-blue-200"></div>
-					<div className="h-0.5 w-full rounded-full bg-blue-200"></div>
+					<div className="h-0.5 w-full rounded-full bg-(--primary-light)"></div>
+					<div className="h-0.5 w-full rounded-full bg-(--primary-light)"></div>
+					<div className="h-0.5 w-full rounded-full bg-(--primary-light)"></div>
 				</div>
 			</div>
 
@@ -48,6 +50,6 @@ export default function ProcessCard({
 					</p>
 				</div>
 			</div>
-		</div>
+		</Card>
 	);
 }

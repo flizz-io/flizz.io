@@ -1,6 +1,10 @@
 'use client';
+
 import { motion, useMotionValue, useSpring, Variants } from 'motion/react';
 import React, { useState } from 'react';
+
+import { Card } from '@/components/ui/card';
+import { Button } from '@base-ui/react';
 
 export default function HeroSection() {
 	const x = useMotionValue(0);
@@ -9,7 +13,7 @@ export default function HeroSection() {
 	const smoothX = useSpring(x, { stiffness: 90, damping: 18 });
 	const smoothY = useSpring(y, { stiffness: 90, damping: 18 });
 
-	const handleMouseMove = (e: React.MouseEvent<HTMLButtonElement>) => {
+	const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
 		const rect = e.currentTarget.getBoundingClientRect();
 
 		const centerX = rect.left + rect.width / 2;
@@ -101,18 +105,20 @@ export default function HeroSection() {
 					variants={item}
 					className="mt-8 flex w-full max-w-3xl flex-col items-center justify-center gap-4 sm:flex-row"
 				>
-					<motion.button
+					<motion.div
 						onClick={() => setOpenModal(true)}
 						variants={item}
 						style={{ x: smoothX, y: smoothY }}
 						onMouseMove={handleMouseMove}
 						onMouseLeave={handleMouseLeave}
-						className="relative isolate grid size-30 place-items-center rounded-full text-sm font-medium md:size-40 md:text-lg"
+						className="rounded-full"
 					>
-						<span className="absolute inset-0 -z-1 animate-[rotate-infinity_6s_linear_infinite] rounded-full bg-linear-to-b from-blue-500 to-cyan-400 blur-lg" />
-						<span className="absolute inset-0 z-2 rounded-full border border-white" />
-						<span className="text-white">Get Started</span>
-					</motion.button>
+						<Button className="relative isolate grid size-30 place-items-center rounded-full text-sm font-medium md:size-40 md:text-lg">
+							<span className="absolute inset-0 -z-1 animate-[rotate-infinity_6s_linear_infinite] rounded-full bg-linear-to-b from-blue-500 to-cyan-400 blur-lg" />
+							<span className="absolute inset-0 z-2 rounded-full border border-white" />
+							<span className="text-white">Get Started</span>
+						</Button>
+					</motion.div>
 				</motion.div>
 			</motion.div>
 
@@ -121,7 +127,7 @@ export default function HeroSection() {
 					onClick={() => setOpenModal(false)}
 					className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm"
 				>
-					<div
+					<Card
 						onClick={(e) => e.stopPropagation()}
 						className="z-5 flex w-full max-w-md flex-col items-center rounded-xl bg-white p-8 shadow-2xl"
 					>
@@ -132,13 +138,13 @@ export default function HeroSection() {
 							Select a time that works for you to discuss your
 							project.
 						</p>
-						<button
+						<Button
 							onClick={() => setOpenModal(false)}
 							className="w-full rounded-lg bg-gray-100 py-3 font-medium text-gray-800 transition-colors hover:bg-gray-200"
 						>
 							Close
-						</button>
-					</div>
+						</Button>
+					</Card>
 				</div>
 			)}
 		</div>

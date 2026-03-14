@@ -1,8 +1,11 @@
 'use client';
+
 import { ChevronDownIcon, MenuIcon, XIcon } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
+
+import { BookACallCTA } from './book-a-call-cta';
 
 export default function LandingNavbar() {
 	const links = [
@@ -58,6 +61,12 @@ export default function LandingNavbar() {
 						<Link
 							href={'/'}
 							className="rounded-full border border-blue-200 bg-transparent px-5 py-2 text-[17px] font-normal tracking-wide text-[#3b82f6] backdrop-blur-sm"
+							onClick={() => {
+								document.body.scrollIntoView({
+									behavior: 'smooth',
+									block: 'start'
+								});
+							}}
 						>
 							Flizz
 						</Link>
@@ -77,11 +86,7 @@ export default function LandingNavbar() {
 						</div>
 
 						{/* Desktop Button */}
-						<button className="rounded-full bg-white p-1 shadow-lg/4">
-							<span className="block rounded-full px-4 py-1.5 font-semibold transition-colors duration-500 hover:bg-neutral-100">
-								Book a Call
-							</span>
-						</button>
+						<BookACallCTA>Book a call</BookACallCTA>
 					</div>
 				</div>
 
@@ -129,11 +134,9 @@ export default function LandingNavbar() {
 									</a>
 								))}
 
-								<button className="mx-auto w-fit rounded-full bg-white p-1 shadow-lg/4">
-									<span className="block rounded-full px-6 py-1.5 font-semibold transition-colors duration-500 hover:bg-neutral-100">
-										Book a Call
-									</span>
-								</button>
+								<BookACallCTA className="mx-auto">
+									Book a Call
+								</BookACallCTA>
 							</motion.div>
 						)}
 					</AnimatePresence>

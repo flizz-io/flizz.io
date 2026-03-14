@@ -1,3 +1,5 @@
+import { Card } from '@/components/ui/card';
+
 export default function BenefitsSection() {
 	const benefits = [
 		{
@@ -64,7 +66,7 @@ export default function BenefitsSection() {
 
 				<div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-x-12 md:gap-y-16 lg:grid-cols-3">
 					{benefits.map((b, i) => (
-						<div
+						<Card
 							key={i}
 							className="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-slate-50/50 p-4"
 						>
@@ -90,7 +92,7 @@ export default function BenefitsSection() {
 									{b.desc}
 								</p>
 							</div>
-						</div>
+						</Card>
 					))}
 				</div>
 			</div>
