@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import Marquee from 'react-fast-marquee';
 
-export default function Brand() {
+export function Brand() {
 	const logos = [
 		'/brand1.png',
 		'/brand1.png',

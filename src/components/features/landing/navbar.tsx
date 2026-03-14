@@ -7,7 +7,7 @@ import { useState, useEffect } from 'react';
 
 import { BookACallCTA } from './book-a-call-cta';
 
-export default function LandingNavbar() {
+export function LandingNavbar() {
 	const links = [
 		{ id: 1, text: 'Progress', href: '#' },
 		{ id: 2, text: 'Service', href: '#' },

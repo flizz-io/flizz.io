@@ -10,7 +10,7 @@ export interface ProcessCardProps {
 	illustration: ReactNode;
 }
 
-export default function ProcessCard({
+export function ProcessCard({
 	number,
 	title,
 	description,

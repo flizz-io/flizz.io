@@ -1,6 +1,6 @@
 'use client';
 
-export default function FinalCtaSection() {
+export function FinalCtaSection() {
 	return (
 		<section className="w-full py-24">
 			<div className="flizz-container">
@@ -36,7 +36,7 @@ export default function FinalCtaSection() {
 									key={i}
 									className="flex items-start gap-4"
 								>
-									<div className="mt-1 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-green-100">
+									<div className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-100">
 										<svg
 											width="14"
 											height="14"

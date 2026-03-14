@@ -1,7 +1,7 @@
 import { motion, MotionValue, useTransform } from 'motion/react';
-import { ServiceType } from './services-data';
+import { ServiceType } from './services-section';
 
-const ServiceCard = ({
+export const ServiceCard = ({
 	service,
 	index,
 	progress,
@@ -84,5 +84,3 @@ const ServiceCard = ({
 		</motion.div>
 	);
 };
-
-export { ServiceCard };

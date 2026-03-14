@@ -1,3 +1,4 @@
-export { default as Navbar } from './navbar';
-export { default as LandingHome } from './home';
-export { default as HeroSection } from './hero-section';
+export * from './navbar';
+export * from './home';
+export * from './section';
+export * from './book-a-call-cta';

@@ -6,7 +6,7 @@ import React, { useState } from 'react';
 import { Card } from '@/components/ui/card';
 import { Button } from '@base-ui/react';
 
-export default function HeroSection() {
+export function HeroSection() {
 	const x = useMotionValue(0);
 	const y = useMotionValue(0);
 

@@ -12,5 +12,8 @@
 		"typescript",
 		"javascriptreact",
 		"typescriptreact"
-	]
+	],
+	"[snippets]": {
+		"editor.defaultFormatter": "vscode.json-language-features"
+	}
 }

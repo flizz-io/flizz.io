@@ -1,6 +1,6 @@
 import { Card } from '@/components/ui/card';
 
-export default function BenefitsSection() {
+export function BenefitsSection() {
 	const benefits = [
 		{
 			title: 'Generate ROI, not just features',

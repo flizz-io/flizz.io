@@ -1,6 +1,6 @@
 import { Card } from '@/components/ui/card';
 
-export default function ProblemSection() {
+export function ProblemSection() {
 	return (
 		<section className="w-full py-24">
 			<div className="flizz-container mx-auto">

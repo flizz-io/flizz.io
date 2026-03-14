@@ -72,9 +72,7 @@ const HomePage = () => {
 		// 	</main>
 		// </div>
 
-		<div>
-			<LandingHome />
-		</div>
+		<LandingHome />
 	);
 };
 

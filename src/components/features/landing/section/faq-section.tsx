@@ -35,7 +35,7 @@ const faqs = [
 	}
 ];
 
-export default function FaqSection() {
+export function FaqSection() {
 	const [openIndex, setOpenIndex] = useState<number | null>(0);
 
 	const toggleAccordion = (index: number) => {

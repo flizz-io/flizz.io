@@ -1,7 +1,7 @@
 import { Twitter, Linkedin, Facebook } from 'lucide-react';
 import Link from 'next/link';
 
-const Footer = () => {
+export const Footer = () => {
 	return (
 		<footer className="px-2.5">
 			<div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-8 rounded-[32px] border border-gray-100 bg-white p-2.5 md:flex-row md:items-center md:p-12">
@@ -86,5 +86,3 @@ const Footer = () => {
 		</footer>
 	);
 };
-
-export default Footer;
