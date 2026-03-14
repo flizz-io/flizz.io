@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 
-import { Card } from '@/components/ui/card';
+import { Card, CardContent, CardTitle } from '@/components/ui/card';
 
 export interface ProcessCardProps {
 	number: string;
@@ -18,7 +18,7 @@ export function ProcessCard({
 	illustration
 }: ProcessCardProps) {
 	return (
-		<Card className="flex w-full flex-col items-center rounded-2xl p-6">
+		<Card className="flex w-full flex-col items-center p-4 md:p-6">
 			<div className="mb-4 flex w-full items-center justify-between">
 				<span className="text-primary text-xl font-medium">
 					{number}
@@ -35,12 +35,13 @@ export function ProcessCard({
 			</div>
 
 			<div className="w-full">
-				<h3 className="mb-2 text-xl font-medium text-gray-900">
+				<CardTitle className="mb-2 text-xl font-medium text-gray-900">
 					{title}
-				</h3>
-				<p className="mb-4 text-[15px] leading-relaxed text-gray-500">
+				</CardTitle>
+
+				<CardContent className="mb-4 p-0 text-[15px] leading-relaxed text-gray-500">
 					{description}
-				</p>
+				</CardContent>
 				<div className="mt-auto border-t border-gray-100 pt-4">
 					<p className="mb-1 text-xs font-semibold tracking-wider text-gray-400 uppercase">
 						What You Get

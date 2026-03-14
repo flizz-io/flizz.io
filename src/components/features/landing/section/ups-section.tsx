@@ -1,7 +1,7 @@
 import React from 'react';
 import { ShieldCheck, CalendarClock, Zap } from 'lucide-react';
 
-import { Card } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 
 interface USPProps {
 	description: string;
@@ -40,12 +40,13 @@ export const USPSection = () => {
 					{features.map((feature, index) => (
 						<Card
 							key={index}
-							className="p-6"
+							className="border p-6 transition-colors hover:border-blue-500"
 						>
-							<div className="shrink-0">{feature.icon}</div>
-							<p className="text-lg leading-snug font-medium text-slate-700 dark:text-slate-300">
+							<div className="mb-4">{feature.icon}</div>
+
+							<CardContent className="p-0 text-lg font-medium text-slate-700 dark:text-slate-300">
 								{feature.description}
-							</p>
+							</CardContent>
 						</Card>
 					))}
 				</div>

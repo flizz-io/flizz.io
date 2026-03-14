@@ -21,7 +21,7 @@ export function BookACallCTA({
 			)}
 			variant="ghost"
 		>
-			<span className="block rounded-full px-4.5 py-1.75 transition-colors duration-300 group-hover:bg-neutral-100">
+			<span className="block rounded-full px-4.5 py-2 transition-colors duration-300 group-hover:bg-neutral-100">
 				{children}
 			</span>
 		</Button>

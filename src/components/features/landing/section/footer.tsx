@@ -3,8 +3,8 @@ import Link from 'next/link';
 
 export const Footer = () => {
 	return (
-		<footer className="px-2.5">
-			<div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-8 rounded-[32px] border border-gray-100 bg-white p-2.5 md:flex-row md:items-center md:p-12">
+		<footer className="flizz-container mx-auto">
+			<div className="flex flex-col items-start justify-between gap-8 rounded-xl border p-5 md:flex-row md:items-center">
 				<div className="max-w-sm space-y-6 max-md:mx-auto max-md:text-center">
 					<div className="inline-block rounded-full border border-blue-100 bg-blue-50 px-6 py-2">
 						<Link

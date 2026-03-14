@@ -1,6 +1,7 @@
 import { Star } from 'lucide-react';
 import Image from 'next/image';
 
+import { Card, CardContent } from '@/components/ui/card';
 interface TestimonialCardProps {
 	name: string;
 	role: string;
@@ -17,7 +18,7 @@ export function TestimonialCard({
 	rating = 5
 }: TestimonialCardProps) {
 	return (
-		<div className="flex w-[350px] shrink-0 flex-col gap-4 rounded-xl border border-black/5 bg-black/[0.02] p-6 sm:w-[400px] dark:border-white/5 dark:bg-white/[0.02]">
+		<Card className="flex w-[350px] shrink-0 flex-col gap-4 rounded-xl border border-black/5 bg-black/2 p-6 sm:w-[400px] dark:border-white/5 dark:bg-white/2">
 			<div className="flex items-center gap-1 text-[#f97316]">
 				{Array.from({ length: 5 }).map((_, i) => (
 					<Star
@@ -26,9 +27,9 @@ export function TestimonialCard({
 					/>
 				))}
 			</div>
-			<p className="text-foreground/80 min-h-[100px] flex-1 text-sm leading-relaxed">
+			<CardContent className="text-foreground/80 min-h-[100px] flex-1 text-sm leading-relaxed">
 				{text}
-			</p>
+			</CardContent>
 			<div className="mt-2 flex items-center gap-3">
 				<div className="relative h-10 w-10 overflow-hidden rounded-full">
 					<Image
@@ -47,6 +48,6 @@ export function TestimonialCard({
 					</span>
 				</div>
 			</div>
-		</div>
+		</Card>
 	);
 }

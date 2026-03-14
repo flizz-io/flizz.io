@@ -2,6 +2,7 @@
 
 import { useRef, JSX } from 'react';
 import { useScroll } from 'motion/react';
+
 import { ServiceCard } from './service-card';
 
 export type ServiceType = {
@@ -210,9 +211,6 @@ export function ServicesSection() {
 						/>
 					))}
 				</div>
-
-				{/* Empty spacer so the last card has room to scroll */}
-				{/* <div className="h-[20vh]"></div> */}
 			</div>
 		</section>
 	);

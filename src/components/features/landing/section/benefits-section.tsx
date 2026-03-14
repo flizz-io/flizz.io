@@ -1,4 +1,4 @@
-import { Card } from '@/components/ui/card';
+import { Card, CardContent, CardTitle } from '@/components/ui/card';
 
 export function BenefitsSection() {
 	const benefits = [
@@ -64,11 +64,11 @@ export function BenefitsSection() {
 					</p>
 				</div>
 
-				<div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-x-12 md:gap-y-16 lg:grid-cols-3">
+				<div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 					{benefits.map((b, i) => (
 						<Card
 							key={i}
-							className="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-slate-50/50 p-4"
+							className="group flex flex-col gap-4 bg-slate-50/50 p-4"
 						>
 							<div className="flex size-12 items-center justify-center rounded-xl border border-gray-200 bg-gray-100 text-blue-400 transition-colors group-hover:border-blue-400 group-hover:bg-blue-400 group-hover:text-white">
 								<svg
@@ -85,12 +85,12 @@ export function BenefitsSection() {
 								</svg>
 							</div>
 							<div>
-								<h3 className="mb-2 text-xl font-medium">
+								<CardTitle className="mb-2 text-xl font-medium">
 									{b.title}
-								</h3>
-								<p className="text-sm leading-relaxed text-gray-600 md:text-base">
+								</CardTitle>
+								<CardContent className="p-0 text-sm leading-relaxed text-gray-600 md:text-base">
 									{b.desc}
-								</p>
+								</CardContent>
 							</div>
 						</Card>
 					))}
