@@ -1,0 +1,169 @@
+import { Card, CardContent, CardTitle } from '@/components/ui/card';
+
+export function ProblemSection() {
+	const problems = [
+		{
+			title: "Generic off-the-shelf tools that don't fit",
+			description:
+				"You're forcing your unique processes into rigid templates. Manual workarounds everywhere. Features you pay for but never use.",
+			icon: (
+				<svg
+					width="24"
+					height="24"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="#ef4444"
+					strokeWidth="2"
+					strokeLinecap="round"
+					strokeLinejoin="round"
+				>
+					<rect
+						x="3"
+						y="3"
+						width="18"
+						height="18"
+						rx="2"
+						ry="2"
+					></rect>
+					<line
+						x1="9"
+						y1="3"
+						x2="9"
+						y2="21"
+					></line>
+				</svg>
+			)
+		},
+		{
+			title: 'Unreliable freelancers and scattered contractors',
+			description:
+				'No one owns the full picture. Communication breaks down. Code quality is inconsistent.',
+			icon: (
+				<svg
+					width="24"
+					height="24"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="#ef4444"
+					strokeWidth="2"
+					strokeLinecap="round"
+					strokeLinejoin="round"
+				>
+					<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+					<circle
+						cx="9"
+						cy="7"
+						r="4"
+					></circle>
+					<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+					<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+				</svg>
+			)
+		},
+		{
+			title: 'Slow-moving agencies or internal teams',
+			description:
+				'Months of meetings. Endless scope discussions. Requirements change before launch.',
+			icon: (
+				<svg
+					width="24"
+					height="24"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="#ef4444"
+					strokeWidth="2"
+					strokeLinecap="round"
+					strokeLinejoin="round"
+				>
+					<circle
+						cx="12"
+						cy="12"
+						r="10"
+					></circle>
+					<polyline points="12 6 12 12 16 14"></polyline>
+				</svg>
+			)
+		}
+	];
+	return (
+		<section className="w-full py-24">
+			<div className="flizz-container mx-auto">
+				{/* Section Header */}
+				<div className="mx-auto mb-16 flex max-w-3xl flex-col items-center text-center">
+					<span className="mb-4 text-sm font-bold tracking-wider text-red-500 uppercase">
+						The Problem
+					</span>
+					<h2 className="mb-6 text-3xl leading-tight font-semibold tracking-tight text-gray-900 md:text-5xl">
+						Is This How You&apos;re Building Your Digital Solutions?
+					</h2>
+					<p className="text-lg text-gray-600">
+						Most businesses face the same frustrating choices when
+						building software.
+					</p>
+				</div>
+
+				{/* 3 Columns Pain Points */}
+
+				<div className="mb-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+					{problems.map((item, index) => (
+						<Card
+							key={index}
+							className="p-6"
+						>
+							<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border bg-white shadow-sm">
+								{item.icon}
+							</div>
+
+							<CardTitle className="mb-3 text-xl font-semibold">
+								{item.title}
+							</CardTitle>
+
+							<CardContent className="p-0 text-[15px] leading-relaxed text-gray-600">
+								{item.description}
+							</CardContent>
+						</Card>
+					))}
+				</div>
+
+				{/* The Real Cost Banner */}
+				<Card className="mx-auto flex max-w-5xl flex-col items-center bg-red-50 p-8 text-center md:p-10">
+					<div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-red-600">
+						<svg
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							strokeWidth="2.5"
+							strokeLinecap="round"
+							strokeLinejoin="round"
+						>
+							<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+							<line
+								x1="12"
+								y1="9"
+								x2="12"
+								y2="13"
+							></line>
+							<line
+								x1="12"
+								y1="17"
+								x2="12.01"
+								y2="17"
+							></line>
+						</svg>
+					</div>
+					<CardTitle className="mb-4 text-2xl font-bold text-gray-900">
+						The Real Cost
+					</CardTitle>
+					<CardContent className="max-w-3xl text-lg leading-relaxed text-gray-700">
+						Technology that holds you back instead of moving you
+						forward. Competitive advantages you can&apos;t capture.
+						Growth opportunities you can&apos;t pursue. Teams
+						frustrated by tools that make work harder, not easier.
+					</CardContent>
+				</Card>
+			</div>
+		</section>
+	);
+}
