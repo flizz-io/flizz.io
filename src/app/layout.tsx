@@ -5,6 +5,7 @@ import { ReactNode } from 'react';
 
 import { TooltipProvider } from '@/ui/tooltip';
 import { Toaster } from '@/ui/sonner';
+import { Footer, LandingNavbar } from '@/components/features';
 
 const geistSans = Geist({
 	variable: '--font-geist-sans',
@@ -40,8 +41,10 @@ const RootLayout = ({
 				className={`${geistSans.variable} ${geistMono.variable} antialiased`}
 			>
 				<TooltipProvider>
+					<LandingNavbar />
 					{children}
 					<Toaster position="bottom-right" />
+					<Footer />
 				</TooltipProvider>
 			</body>
 		</html>

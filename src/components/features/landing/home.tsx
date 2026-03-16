@@ -1,5 +1,4 @@
 import { HeroSection } from './section';
-import { LandingNavbar } from './navbar';
 import {
 	USPSection,
 	Brand,
@@ -10,14 +9,12 @@ import {
 	BenefitsSection,
 	TestimonialSection,
 	FaqSection,
-	FinalCtaSection,
-	Footer
+	FinalCtaSection
 } from './section';
 
 export function LandingHome() {
 	return (
 		<div>
-			<LandingNavbar />
 			<HeroSection />
 			<USPSection />
 			<Brand />
@@ -30,7 +27,6 @@ export function LandingHome() {
 			{/* <PricingSection/> */}
 			<FaqSection />
 			<FinalCtaSection />
-			<Footer />
 		</div>
 	);
 }
