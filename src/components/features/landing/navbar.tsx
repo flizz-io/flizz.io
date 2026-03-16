@@ -4,13 +4,16 @@ import { ChevronDownIcon, MenuIcon, XIcon } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 
 import { BookACallCTA } from './book-a-call-cta';
 
 export function LandingNavbar() {
+	const pathname = usePathname();
+	const isHomePage = pathname === '/';
 	const links = [
-		{ id: 1, text: 'Progress', href: '#' },
-		{ id: 2, text: 'Service', href: '#' },
+		{ id: 1, text: 'Home', href: '/' },
+		{ id: 2, text: 'About', href: '/about' },
 		{ id: 3, text: 'Projects', href: '#' },
 		{ id: 4, text: 'Pricing', href: '#' },
 		{ id: 5, text: 'Blog', href: '#' },
@@ -74,14 +77,14 @@ export function LandingNavbar() {
 						{/* Desktop Links */}
 						<div className="flex gap-2">
 							{links.map((l) => (
-								<a
+								<Link
 									key={l.id}
 									href={l.href}
 									className="group relative isolate px-3.5 py-1.5"
 								>
 									{l.text}
 									<span className="absolute inset-0 -z-1 scale-90 rounded-full bg-white text-[13px] opacity-0 shadow-md transition-[scale,opacity] duration-300 will-change-[scale,opacity] group-hover:scale-100 group-hover:opacity-100" />
-								</a>
+								</Link>
 							))}
 						</div>
 
@@ -144,7 +147,7 @@ export function LandingNavbar() {
 			</div>
 
 			<AnimatePresence>
-				{!scrolled && (
+				{!scrolled && isHomePage && (
 					<motion.div
 						initial={{ opacity: 0, y: 20 }}
 						animate={{ opacity: 1, y: 0 }}
