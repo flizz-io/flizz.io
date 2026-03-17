@@ -1,4 +1,3 @@
-import { HeroSection } from './section';
 import {
 	USPSection,
 	Brand,
@@ -9,7 +8,8 @@ import {
 	BenefitsSection,
 	TestimonialSection,
 	FaqSection,
-	FinalCtaSection
+	FinalCtaSection,
+	HeroSection
 } from './section';
 
 export function LandingHome() {

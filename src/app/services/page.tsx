@@ -1,3 +1,5 @@
+'use client';
+
 import {
 	Zap,
 	Layers,
@@ -10,11 +12,13 @@ import {
 	ShoppingCart,
 	CreditCard,
 	Puzzle,
-	Monitor
+	Monitor,
+	ArrowRight
 } from 'lucide-react';
+import Link from 'next/link';
+import { motion } from 'motion/react';
 
 import { Card, CardDescription, CardTitle } from '@/components/ui/card';
-import Link from 'next/link';
 
 export default function Servicepage() {
 	const services = [
@@ -103,6 +107,7 @@ export default function Servicepage() {
 			path: '/services/mobile-app'
 		}
 	];
+
 	return (
 		<div className="flex min-h-screen w-full items-center justify-center py-20 md:py-32">
 			<div className="flizz-container mx-auto">
@@ -111,26 +116,44 @@ export default function Servicepage() {
 				</h2>
 
 				<div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-					{services.map((service) => (
-						<Link
+					{services.map((service, index) => (
+						<motion.div
 							key={service.id}
-							href={service.path}
+							initial={{ opacity: 0, y: 30 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true }}
+							transition={{ duration: 0.5, delay: index * 0.1 }}
 						>
-							<Card className="group relative h-full rounded-2xl border border-gray-100 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-xl">
-								<div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition-colors duration-300 group-hover:rotate-6 group-hover:bg-blue-600 group-hover:text-white">
-									{service.icon}
-								</div>
+							<Link
+								href={service.path}
+								className="group block h-full"
+							>
+								<Card className="relative h-full overflow-hidden rounded-xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:shadow-md">
+									<div className="absolute -top-5 -right-5 h-20 w-20 rounded-full bg-blue-50 transition-all duration-500 group-hover:scale-150 group-hover:bg-blue-100/50" />
 
-								<CardTitle className="mb-3 text-xl font-semibold text-gray-800 transition-colors group-hover:text-blue-600">
-									{service.title}
-								</CardTitle>
-								<CardDescription className="text-sm leading-relaxed text-gray-500">
-									{service.desc}
-								</CardDescription>
+									<div className="relative mb-3 flex h-12 w-12 items-center justify-center rounded-lg bg-blue-50 text-blue-600 transition-all duration-300 group-hover:scale-105 group-hover:bg-blue-600 group-hover:text-white">
+										{service.icon}
+									</div>
 
-								<div className="absolute bottom-0 left-0 h-1 w-full rounded-b-2xl bg-transparent transition-all duration-300 group-hover:bg-blue-600"></div>
-							</Card>
-						</Link>
+									<div className="relative space-y-2">
+										<CardTitle className="text-lg font-semibold text-slate-800 transition-colors duration-300 group-hover:text-blue-600">
+											{service.title}
+										</CardTitle>
+
+										<CardDescription className="line-clamp-2 text-sm text-slate-500">
+											{service.desc}
+										</CardDescription>
+									</div>
+
+									<div className="mt-3 flex items-center gap-1 text-sm font-medium text-blue-600 opacity-0 transition-all duration-300 group-hover:translate-x-1 group-hover:opacity-100">
+										<span>View Details</span>
+										<ArrowRight size={14} />
+									</div>
+
+									<span className="absolute bottom-0 left-0 h-0.5 w-0 bg-linear-to-r from-blue-400 to-blue-600 transition-all duration-500 group-hover:w-full" />
+								</Card>
+							</Link>
+						</motion.div>
 					))}
 				</div>
 			</div>
