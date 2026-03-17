@@ -56,13 +56,13 @@ export default function ShopifyDevelopmentPage() {
 						</CardTitle>
 						<div className="grow space-y-4">
 							{[
-								"Standard Shopify features don't support your business model",
+								'Standard Shopify features don&apos;t support your business model',
 								'You need unique pricing rules, discounts, or subscription models',
 								'Managing inventory across multiple locations or channels is chaos',
-								"Your workflow requires automation that existing apps don't offer",
+								'Your workflow requires automation that existing apps don&apos;t offer',
 								'You want custom checkout experiences or post-purchase flows',
 								'Integration with external systems (ERP, 3PL, CRM) needs to be seamless',
-								"You're building a unique customer experience competitors can't replicate",
+								'You&apos;re building a unique customer experience competitors can&apos;t replicate',
 								'Off-the-shelf apps almost work but miss critical features you need',
 								'Selling on multiple channels and need unified management from Shopify'
 							].map((point, i) => (

@@ -31,14 +31,14 @@ export default function AutomationPage() {
 						<span className="text-blue-600">Repetitive Work.</span>
 					</h2>
 					<p className="text-xl leading-relaxed text-slate-600">
-						Your team shouldn't spend time on tasks software can
-						handle better, faster, and 24/7. Intelligent automation
-						eliminates repetitive work - data entry, document
-						processing, report generation, routine decisions,
-						freeing humans for strategy, creativity, and growth. We
-						identify bottlenecks in your operations, design
-						automation that handles the routine, and deliver systems
-						that work reliably without constant supervision.
+						Your team shouldn&apos;t spend time on tasks software
+						can handle better, faster, and 24/7. Intelligent
+						automation eliminates repetitive work - data entry,
+						document processing, report generation, routine
+						decisions, freeing humans for strategy, creativity, and
+						growth. We identify bottlenecks in your operations,
+						design automation that handles the routine, and deliver
+						systems that work reliably without constant supervision.
 						<span className="font-semibold text-slate-900 underline decoration-blue-400 decoration-4 underline-offset-4">
 							{' '}
 							More output, fewer errors, happier teams.
@@ -60,11 +60,11 @@ export default function AutomationPage() {
 								'Your team spends hours on repetitive, manual tasks daily',
 								'Data entry errors cost time, money, or customer trust',
 								'Processes that should take minutes take hours or days',
-								"You're hiring people to do work that software should handle",
-								"Scaling operations means hiring proportionally - you can't scale efficiently",
-								"Reports and analysis are always outdated by the time they're ready",
+								'You&apore hiring people to do work that software should handle',
+								'Scaling operations means hiring proportionally - you can&apot scale efficiently',
+								'Reports and analysis are always outdated by the time they&apore ready',
 								'Critical processes depend on individuals - vacation or turnover creates chaos',
-								"You know things could be faster but don't know where to start"
+								'You know things could be faster but don&apot know where to start'
 							].map((point, i) => (
 								<div
 									key={i}
@@ -168,7 +168,7 @@ export default function AutomationPage() {
 							{
 								icon: <CheckCircle />,
 								t: 'Consistent accuracy',
-								d: "Automated processes don't make typos or skip steps - reliable output every time"
+								d: 'Automated processes don&apos;t make typos or skip steps - reliable output every time'
 							},
 							{
 								icon: <Repeat />,

@@ -38,8 +38,8 @@ export default function OnlineStorePage() {
 						checkout. We build e-commerce experiences optimized for
 						conversion at every step - fast loading, intuitive
 						navigation, frictionless checkout, and mobile-first
-						design. Whether you're launching your first store or
-						rebuilding an underperforming one, we create online
+						design. Whether you&apos;re launching your first store
+						or rebuilding an underperforming one, we create online
 						shopping experiences that feel trustworthy, load
 						instantly, and guide customers smoothly from product
 						discovery to completed purchase.
@@ -64,11 +64,11 @@ export default function OnlineStorePage() {
 								'High cart abandonment rates are killing your conversion rates',
 								'Mobile customers struggle with your desktop-focused design',
 								'Managing products and inventory is painful with your current platform',
-								"You're ready to sell online but don't know where to start",
-								"Payment processing feels clunky or customers don't trust the checkout",
-								"Your store can't scale with growing product catalog or traffic",
-								"You need custom features that template themes can't deliver",
-								"Selling on multiple channels but can't keep inventory synchronized",
+								'You&apos;re ready to sell online but don&apos;t know where to start',
+								'Payment processing feels clunky or customers don&apos;t trust the checkout',
+								'Your store can&apos;t scale with growing product catalog or traffic',
+								'You need custom features that template themes can&apos;t deliver',
+								'Selling on multiple channels but can&apos;t keep inventory synchronized',
 								'Product data management across channels is chaotic and error-prone'
 							].map((point, i) => (
 								<div
