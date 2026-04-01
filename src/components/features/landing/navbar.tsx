@@ -15,7 +15,7 @@ export function LandingNavbar() {
 		{ id: 1, text: 'Home', href: '/' },
 		{ id: 2, text: 'About', href: '/about' },
 		{ id: 3, text: 'Projects', href: '#' },
-		{ id: 4, text: 'Pricing', href: '#' },
+		{ id: 4, text: 'Services', href: '/services' },
 		{ id: 5, text: 'Blog', href: '#' },
 		{ id: 6, text: 'Contact', href: '#' }
 	];

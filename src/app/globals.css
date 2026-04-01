@@ -80,10 +80,10 @@
 	--sidebar-accent-foreground: oklch(0.205 0 0);
 	--sidebar-border: oklch(0.922 0 0);
 	--sidebar-ring: oklch(0.708 0 0);
-/* new colors */
-	  --primary: #3b82f6;
-  --primary-light: #dbeafe;
-  --card-bg: #f8fbff;
+	/* new colors */
+	--primary: #3b82f6;
+	--primary-light: #dbeafe;
+	--card-bg: #f8fbff;
 }
 
 .dark {
@@ -132,6 +132,10 @@
 	}
 }
 
+html {
+	scroll-behavior: smooth;
+}
+
 body {
 	font-family: var(--font-geist-sans), sans-serif;
 }
@@ -142,7 +146,7 @@ code {
 
 .flizz-container {
 	max-width: 1200px;
-	padding-inline: 10px;
+	padding-inline: 16px;
 	margin-inline: auto;
 }
 

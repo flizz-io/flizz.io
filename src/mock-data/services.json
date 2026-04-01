@@ -1,0 +1,1062 @@
+[
+    {
+  "slug": "mvp-development",
+  "heading": "MVP Development",
+  "subHeading": "Validate Fast. Build Smart. Scale When Ready.",
+  "text": "Great ideas need proof, not perfection. An MVP gets your concept into users' hands quickly - testing assumptions, gathering real feedback, and proving market fit before you invest heavily. We build functional MVPs in 4-8 weeks that validate your riskiest hypotheses first, giving you the clarity to pivot or scale with confidence. No bloat, no waste! Just the essential features that prove your concept works.",
+
+  "youNeedUsIf": [
+    "You have a product idea but aren't sure if people will actually use it",
+    "Investors or stakeholders want to see traction before committing resources",
+    "You're worried about building the wrong thing and wasting time and money",
+    "Your market moves fast and you need to launch before competitors do",
+    "You want to test multiple approaches quickly before choosing the best path",
+    "You need real user feedback, not assumptions, to guide your product roadmap",
+    "Budget is tight and you want to prove value before full-scale investment"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Discovery & Validation Workshop",
+      "description": "We start by understanding your vision, target users, and business goals. Together, we identify your riskiest assumptions and prioritize features that test them effectively."
+    },
+    {
+      "title": "Core Feature Definition",
+      "description": "We strip away indifferent ones and focus on the minimum feature set that proves your concept. Every feature must answer a critical question about your product's viability."
+    },
+    {
+      "title": "Rapid Prototyping & Design",
+      "description": "Interactive prototypes show how the MVP will work and feel. We test user flows, gather early feedback, and refine before writing a single line of production code."
+    },
+    {
+      "title": "Agile Development (4-8 Weeks)",
+      "description": "We build in 2-week sprints with continuous progress updates. You see working software weekly, provide feedback, and stay involved without slowing us down."
+    },
+    {
+      "title": "Launch & User Testing",
+      "description": "We deploy to real users - whether that's a beta group, pilot customers, or early adopters. Real usage data tells you what's working and what needs to change."
+    },
+    {
+      "title": "Learning & Iteration Plan",
+      "description": "Post-launch, we analyze user behavior, gather feedback, and create a roadmap for v2. Now you have data-backed decisions instead of guesswork"
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "A working product in 4-8 weeks",
+      "description": "Functional MVP that real users can test, not just mockups or demos"
+    },
+    {
+      "title": "Validated core assumptions",
+      "description": "Know if your idea solves a real problem people will pay for"
+    },
+    {
+      "title": "Real user feedback and data",
+      "description": "Usage metrics, user interviews, and behavioral insights guide next steps"
+    },
+    {
+      "title": "Scalable technical foundation",
+      "description": "Clean architecture ready to grow - not throwaway code you'll need to rebuild"
+    },
+    {
+      "title": "Clear product roadmap",
+      "description": "Data-driven priorities for v2 based on what users actually want and use"
+    },
+    {
+      "title": "Investor-ready traction",
+      "description": "Demonstrable user engagement and validation that strengthens funding conversations"
+    },
+    {
+      "title": "Fast pivot capability",
+      "description": "If something isn't working, you learn early enough to change direction without massive losses"
+    },
+    {
+      "title": "Cost-efficient validation",
+      "description": "Prove viability for a fraction of the cost of full product development"
+    }
+  ]
+},
+{
+  "slug": "saas-application-development",
+  "heading": "SaaS Application Development",
+  "subHeading": "Build Platforms That Scale From Day One",
+  "text": "Building a SaaS platform isn't just about features—it, 's about architecture that handles growth, multi-tenancy that keeps data secure, billing that actually works, and integrations that make your product indispensable. We develop cloud-native SaaS applications designed to serve 100 users today and 100,000 tomorrow without expensive rebuilds. From subscription management to enterprise-grade security, we handle the complexity so you can focus on delivering value to customers.",
+
+  "youNeedUsIf": [
+    "You want to build a subscription-based software business",
+    "Your product needs to serve multiple customers with isolated, secure data",
+    "You require flexible billing - usage-based, tiered, or per-seat pricing",
+    "Integration with other tools is critical for customer adoption",
+    "You need enterprise features like SSO, audit logs, and role-based permissions",
+    "Downtime isn't an option! Reliability and uptime are business-critical",
+    "You're planning to scale and don't want to rebuild when you hit growth",
+    "You need a platform that customers can access anywhere, anytime"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Platform Strategy & Architecture",
+      "description": "We map your business model to technical requirements. Multi-tenant vs. single-tenant? What billing model? Which integrations? We design infrastructure that supports your go-to-market strategy."
+    },
+    {
+      "title": "Secure Multi-Tenancy Design",
+      "description": "Complete data isolation between customers. Advanced permissions, role-based access, and enterprise security from day one, not bolted on later."
+    },
+    {
+      "title": "Subscription & Billing Integration",
+      "description": "Automated billing with Stripe, Paddle, or custom solutions. Handle trials, upgrades, downgrades, proration, and failed payments automatically. Dunning management reduces churn."
+    },
+    {
+      "title": "API-First Development",
+      "description": "Every feature accessible via API. Third-party integrations, webhooks, and developer-friendly documentation make your SaaS part of your customers' workflows."
+    },
+    {
+      "title": "Scalable Cloud Infrastructure",
+      "description": "Deployed on AWS, Azure, or Google Cloud with auto-scaling, load balancing, and distributed architecture. Performance stays consistent as usage grows."
+    },
+    {
+      "title": "User Management & Onboarding",
+      "description": "Team features, invitations, SSO support, and smooth onboarding flows that reduce time-to-value. First-time users become active users fast."
+    },
+    {
+      "title": "Monitoring & Analytics",
+      "description": "Real-time dashboards for system health, usage metrics, and customer behavior. Identify issues before customers complain and opportunities before competitors notice."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Enterprise-ready SaaS platform",
+      "description": "Multi-tenant architecture with secure data isolation and compliance built in"
+    },
+    {
+      "title": "Flexible subscription billing",
+      "description": "Automated recurring revenue with trials, upgrades, and payment recovery handled"
+    },
+    {
+      "title": "Seamless integrations ecosystem",
+      "description": "API-first design plus pre-built connections to tools your customers already use"
+    },
+    {
+      "title": "Scalable cloud infrastructure",
+      "description": "Auto-scaling architecture that handles traffic spikes and growth without intervention"
+    },
+    {
+      "title": "Advanced user management",
+      "description": "Teams, roles, permissions, SSO, and onboarding flows that reduce support burden"
+    },
+    {
+      "title": "Reliable uptime and performance",
+      "description": "Monitoring, redundancy, and optimization for consistent user experience at any scale"
+    },
+    {
+      "title": "Data-driven product insights",
+      "description": "Analytics on usage patterns, feature adoption, and customer behavior to guide roadmap"
+    },
+    {
+      "title": "Security and compliance ready",
+      "description": "SOC 2, GDPR, HIPAA considerations built into architecture, not retrofitted later"
+    },
+    {
+      "title": "Clear technical documentation",
+      "description": "For your team and your customers - API docs, integration guides, admin documentation"
+    }
+  ]
+},
+{
+  "slug": "custom-software-development",
+  "heading": "Custom Software Development",
+  "subHeading": "Software Built Around Your Business, Not the Other Way Around",
+  "text": "Off-the-shelf software forces you to adapt your processes to someone else's vision. Custom software does exactly what you need - no more, no less. We build web applications, internal tools, and business systems tailored to your unique workflows, requirements, and competitive strategy. Whether you need specialized functionality, complex integrations, or a solution that becomes your competitive advantage, we deliver software that fits your business like a glove.",
+
+  "youNeedUsIf": [
+    "Generic tools force workarounds that slow your team down",
+    "Your competitive advantage requires capabilities off-the-shelf software can't provide",
+    "You're paying for features you don't use while missing ones you desperately need",
+    "Integration between multiple tools creates manual work and data silos",
+    "Compliance or industry requirements demand specialized functionality",
+    "Your business model is unique and existing software doesn't support it",
+    "You want technology that differentiates you, not commoditizes you",
+    "Licensing costs for commercial software are eating into margins"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Deep Discovery & Requirements Analysis",
+      "description": "We immerse ourselves in your business. How do teams work? What are the pain points? What processes are manual? What data needs to flow where? We document requirements with precision."
+    },
+    {
+      "title": "Custom Architecture Design",
+      "description": "We design systems around your needs - database schema, user flows, integrations, security model. Architecture decisions align with both current operations and future growth."
+    },
+    {
+      "title": "User-Centered Interface Design",
+      "description": "Custom doesn't mean clunky. We design intuitive interfaces your team will actually want to use. Workflows match how people think, reducing training time and adoption friction."
+    },
+    {
+      "title": "Agile Development with Regular Demos",
+      "description": "Build in iterative sprints. You see working software every 2 weeks, provide feedback, and we adjust. No big reveal at the end - you're involved throughout."
+    },
+    {
+      "title": "Integration with Existing Systems",
+      "description": "Connect your new software with CRM, ERP, accounting, marketing tools, databases - whatever you're already using. Data flows automatically, eliminating manual entry."
+    },
+    {
+      "title": "Testing, Security, & Performance",
+      "description": "Rigorous QA, security audits, and performance optimization before launch. We ensure reliability, protect sensitive data, and optimize for speed."
+    },
+    {
+      "title": "Training, Documentation & Handoff",
+      "description": "Your team gets comprehensive training and documentation. You understand how everything works and can make changes independently if needed."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Software that fits your exact workflow",
+      "description": "Built around how your business operates, not forcing you into rigid templates"
+    },
+    {
+      "title": "Competitive differentiation",
+      "description": "Unique capabilities that off-the-shelf tools can't replicate - your advantage, not everyone's"
+    },
+    {
+      "title": "Unified data and processes",
+      "description": "Integrations eliminate silos and manual transfers between systems"
+    },
+    {
+      "title": "Complete ownership and control",
+      "description": "Your code, your infrastructure, your data. Modify anytime, no vendor lock-in"
+    },
+    {
+      "title": "Scalable and maintainable codebase",
+      "description": "Clean, documented code built with modern frameworks - easy to extend and update"
+    },
+    {
+      "title": "Intuitive user experience",
+      "description": "Interfaces designed for your team's mental models, not generic assumptions"
+    },
+    {
+      "title": "Cost efficiency over time",
+      "description": "No per-user licensing fees that grow with your team. Own it outright"
+    },
+    {
+      "title": "Security tailored to your needs",
+      "description": "Compliance, access control, and data protection built for your industry requirements"
+    },
+    {
+      "title": "Long-term technical partnership",
+      "description": "We don't disappear after launch. Ongoing support, updates, and enhancements available"
+    }
+  ]
+},
+{
+  "slug": "progressive-web-apps",
+  "heading": "Progressive Web Apps",
+  "subHeading": "App-like experiences without native app complexity",
+  "text": "Progressive Web Apps deliver the best of both worlds: the reach of websites with the capabilities of native apps. Users access them instantly through browsers - no downloads, no app store approval, no platform restrictions. Yet they work offline, send push notifications, and install to home screens just like native apps. One codebase reaches every platform, updates automatically, and eliminates the friction that kills user adoption.",
+
+  "youNeedUsIf": [
+    "Building separate iOS and Android apps exceeds budget or timeline",
+    "User friction from downloads and installations hurts conversion rates",
+    "You need instant access - users should click a link and start using immediately",
+    "Offline functionality is critical but native development is too expensive",
+    "Cross-platform reach matters more than platform-specific features",
+    "You want automatic updates without users downloading anything",
+    "SEO and discoverability matter - app stores hide you, search engines find PWAs"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Strategy & Feature Planning",
+      "description": "We assess which native capabilities you need - offline access, push notifications, camera, location? We design PWA architecture that delivers app-like experiences within browser capabilities."
+    },
+    {
+      "title": "Responsive Design for All Devices",
+      "description": "One interface adapts beautifully to phones, tablets, and desktops. Touch-optimized for mobile, efficient for desktop - seamless across every screen size."
+    },
+    {
+      "title": "Offline-First Architecture",
+      "description": "Service workers cache essential content and functionality. Your PWA works without internet, syncs when reconnected. Users never hit dead ends."
+    },
+    {
+      "title": "Fast Performance Optimization",
+      "description": "Aggressive caching, lazy loading, and optimized assets. PWAs load instantly, even on slow connections. Better performance than most native apps."
+    },
+    {
+      "title": "Installation & Engagement Features",
+      "description": "Install prompts add PWAs to home screens with custom icons. Push notifications re-engage users. Looks and behaves like a native app."
+    },
+    {
+      "title": "Cross-Platform Testing",
+      "description": "Verify functionality across browsers (Chrome, Safari, Firefox, Edge) and devices (iOS, Android, desktop). Consistent experience everywhere."
+    },
+    {
+      "title": "App-Like Interactions",
+      "description": "Smooth animations, gesture support, and native-feeling interactions. Users forget they're in a browser - it just feels like an app."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Instant access via URLs",
+      "description": "Share a link, users start using immediately. No app store searches or download friction"
+    },
+    {
+      "title": "Cross-platform reach with one codebase",
+      "description": "Works on iOS, Android, desktop, tablets. Build once, run everywhere"
+    },
+    {
+      "title": "Offline functionality",
+      "description": "Core features work without internet, sync automatically when connection returns"
+    },
+    {
+      "title": "Push notifications",
+      "description": "Re-engage users with timely updates, just like native apps"
+    },
+    {
+      "title": "Home screen installation",
+      "description": "Users add your PWA to home screens - looks and launches like a native app"
+    },
+    {
+      "title": "Automatic updates",
+      "description": "Deploy updates instantly to all users. No waiting for app store approval or user downloads"
+    },
+    {
+      "title": "SEO and discoverability",
+      "description": "Search engines index PWAs. Organic traffic drives adoption without app store marketing"
+    },
+    {
+      "title": "Lower development costs",
+      "description": "One team, one codebase vs. separate native iOS and Android development"
+    },
+    {
+      "title": "No platform fees or restrictions",
+      "description": "Bypass app store commissions and approval processes. You control distribution"
+    },
+    {
+      "title": "Better performance",
+      "description": "Faster load times than many native apps, especially on slower connections"
+    }
+  ]
+},
+{
+  "slug": "ai-integration",
+  "heading": "AI Integration",
+  "subHeading": "Intelligence That Actually Works for Your Business",
+  "text": "AI hype is everywhere, but practical business value is rare. We cut through the noise to build AI solutions that solve real problems. Trained on your data, embedded in your workflows, delivering measurable ROI. Whether you need intelligent features in your product, automated decision-making in operations, or predictive capabilities that give you an edge, we integrate AI that works for you, not against you. No science experiments, just results.",
+
+  "youNeedUsIf": [
+    "Your product needs intelligent features to stay competitive",
+    "Competitors are using AI and you're falling behind",
+    "You have data sitting unused that could drive insights and automation",
+    "Manual analysis and decision-making can't keep up with data volume",
+    "You want to add smart recommendations, predictions, or personalization",
+    "Generic AI tools don't understand your domain or business context",
+    "You need AI that integrates with existing systems, not standalone toys",
+    "You want practical ROI, not impressive demos that don't ship"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Business Problem Assessment",
+      "description": "We start with your challenge, not the technology. What decision needs to be faster? What process needs intelligence? What user experience needs personalization? AI is the solution, not the starting point."
+    },
+    {
+      "title": "Data Audit & Preparation",
+      "description": "We evaluate your data quality, volume, and accessibility. Clean, prepare, and structure data for training. If data is insufficient, we design collection strategies or leverage pre-trained models."
+    },
+    {
+      "title": "Model Selection & Custom Training",
+      "description": "Choose the right approach - fine-tune existing models (GPT, Claude, open-source) or build custom ML models. Train on your domain-specific data so AI understands your business context and terminology."
+    },
+    {
+      "title": "Integration Architecture Design",
+      "description": "Design how AI fits into your existing systems. API connections, database access, real-time vs. batch processing, fallback mechanisms when AI confidence is low."
+    },
+    {
+      "title": "Testing & Validation",
+      "description": "Rigorous accuracy testing before deployment. A/B testing against non-AI alternatives proves value. Confidence scoring ensures AI only acts when predictions are reliable."
+    },
+    {
+      "title": "Deployment & Monitoring",
+      "description": "Deploy with monitoring dashboards tracking accuracy, performance, and business impact. Continuous learning loops improve models over time as new data arrives."
+    },
+    {
+      "title": "Human-in-the-Loop Design",
+      "description": "AI augments human decisions, doesn't replace judgment. Clear escalation paths when AI encounters edge cases or low-confidence scenarios."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "AI trained on your specific data",
+      "description": "Models that understand your domain, terminology, and business context—not generic tools"
+    },
+    {
+      "title": "Seamless system integration",
+      "description": "AI capabilities embedded in existing workflows - no disruptive platform changes"
+    },
+    {
+      "title": "Measurable business impact",
+      "description": "Clear ROI metrics - time saved, accuracy improved, revenue increased, costs reduced"
+    },
+    {
+      "title": "Intelligent product features",
+      "description": "Smart recommendations, predictive analytics, personalization that increases engagement and retention"
+    },
+    {
+      "title": "Automated decision-making",
+      "description": "AI handles routine decisions at scale while humans focus on strategic judgment"
+    },
+    {
+      "title": "Continuous improvement",
+      "description": "Models that learn from new data and get smarter over time"
+    },
+    {
+      "title": "Confidence and transparency",
+      "description": "Understand why AI makes recommendations - not black box magic"
+    },
+    {
+      "title": "Scalable intelligence",
+      "description": "AI that handles growing data volume and complexity without proportional cost increases"
+    }
+  ]
+},
+{
+  "slug": "intelligent-automation",
+  "heading": "Intelligent Automation",
+  "subHeading": "Free Your Team from Repetitive Work",
+  "text": "Your team shouldn't spend time on tasks software can handle better, faster, and 24/7. Intelligent automation eliminates repetitive work - data entry, document processing, report generation, routine decisions, freeing humans for strategy, creativity, and growth. We identify bottlenecks in your operations, design automation that handles the routine, and deliver systems that work reliably without constant supervision. More output, fewer errors, happier teams.",
+
+  "youNeedUsIf": [
+    "Your team spends hours on repetitive, manual tasks daily",
+    "Data entry errors cost time, money, or customer trust",
+    "Processes that should take minutes take hours or days",
+    "You're hiring people to do work that software should handle",
+    "Scaling operations means hiring proportionally - you can't scale efficiently",
+    "Reports and analysis are always outdated by the time they're ready",
+    "Critical processes depend on individuals - vacation or turnover creates chaos",
+    "You know things could be faster but don't know where to start"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Process Audit & Bottleneck Identification",
+      "description": "We map your workflows end-to-end. Where do humans do repetitive work? Where do processes slow down? Where do errors happen? We quantify time spent and identify high-impact automation opportunities."
+    },
+    {
+      "title": "Automation Roadmap & ROI Analysis",
+      "description": "Prioritize automations by impact and complexity. Quick wins that save hours weekly come first. Complex automations with longer payback follow. Clear ROI projections for each initiative."
+    },
+    {
+      "title": "Intelligent Automation Design",
+      "description": "Design workflows that handle routine cases automatically while escalating exceptions to humans. Error handling, validation rules, and approval triggers ensure reliability."
+    },
+    {
+      "title": "Technology Selection",
+      "description": "Choose the right automation approach - RPA for legacy systems, API integrations for modern tools, custom scripts for specific tasks, AI for decisions that need intelligence."
+    },
+    {
+      "title": "Build & Test Automation",
+      "description": "Develop automation with extensive testing. Handle edge cases, validate outputs, ensure error recovery. Automation must be reliable, not just fast."
+    },
+    {
+      "title": "Gradual Rollout & Training",
+      "description": "Deploy automation in phases. Train teams on new workflows. Monitor performance closely. Adjust based on real-world usage before full-scale deployment."
+    },
+    {
+      "title": "Monitoring & Continuous Optimization",
+      "description": "Dashboards track automation performance - tasks processed, time saved, error rates. Identify opportunities to expand automation as processes evolve."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Hours saved daily across your team",
+      "description": "Repetitive tasks handled automatically - data entry, transfers, routine processing eliminated"
+    },
+    {
+      "title": "Multiplied productivity",
+      "description": "Same team accomplishes more without working harder - technology does the heavy lifting"
+    },
+    {
+      "title": "Consistent accuracy",
+      "description": "Automated processes don't make typos or skip steps - reliable output every time"
+    },
+    {
+      "title": "24/7 operations",
+      "description": "Automation works around the clock - processes that took days now complete overnight"
+    },
+    {
+      "title": "Scalable operations",
+      "description": "Handle 10x volume without 10x headcount - automation scales effortlessly"
+    },
+    {
+      "title": "Faster turnaround times",
+      "description": "Processes that took hours or days now complete in minutes - speed becomes your advantage"
+    },
+    {
+      "title": "Reduced operational costs",
+      "description": "Lower labor costs for routine work - invest savings in strategic initiatives"
+    },
+    {
+      "title": "Employee satisfaction",
+      "description": "Teams focus on meaningful work, not soul-crushing repetition - better retention and morale"
+    },
+    {
+      "title": "Real-time data and reporting",
+      "description": "Automated data collection and analysis - insights available instantly, not days later"
+    }
+  ]
+},
+{
+  "slug": "chatbots-conversational-ai",
+  "heading": "Chatbots & Conversational AI",
+  "subHeading": "24/7 Support Without 24/7 Staff",
+  "text": "Modern customers expect instant responses - day or night, weekend or holiday. Intelligent chatbots handle inquiries, qualify leads, provide support, and guide users through complex processes without human intervention. We build conversational AI that understands context, answers accurately, and escalates smoothly to humans when needed. Reduce support burden, increase response speed, and deliver better customer experiences without expanding your team.",
+
+  "youNeedUsIf": [
+    "Support tickets overwhelm your team with repetitive questions",
+    "Customers expect instant responses but you can't staff 24/7",
+    "Lead qualification takes time away from closing deals",
+    "Users abandon because they can't get quick answers",
+    "Scaling support means hiring proportionally - expensive and slow",
+    "Simple questions consume time that could go to complex issues",
+    "Different time zones mean someone's always waiting for responses",
+    "Onboarding new users requires too much hand-holding"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Use Case Definition & Conversation Mapping",
+      "description": "Identify what chatbot should handle - support FAQs, lead qualification, order tracking, appointment booking? Map conversation flows for each scenario."
+    },
+    {
+      "title": "Knowledge Base Preparation",
+      "description": "Compile FAQs, support docs, product information, policies. Everything the chatbot needs to answer accurately. Organize and structure for AI training."
+    },
+    {
+      "title": "Natural Language Training",
+      "description": "Train AI on your specific content, terminology, and brand voice. The chatbot understands questions asked different ways and responds in your tone."
+    },
+    {
+      "title": "Multi-Intent Conversation Design",
+      "description": "Handle complex conversations where users ask multiple things. Context awareness lets chatbot follow conversation threads naturally."
+    },
+    {
+      "title": "Smart Escalation Logic",
+      "description": "Define when and how to hand off to humans - complex questions, frustrated users, high-value opportunities. Smooth transitions with full context passed to agents."
+    },
+    {
+      "title": "Integration with Your Systems",
+      "description": "Connect chatbot to CRM, helpdesk, knowledge base, order systems. Pull real-time data to answer user-specific questions (e.g.: account status, order tracking)."
+    },
+    {
+      "title": "Continuous Learning & Optimization",
+      "description": "Monitor conversations to identify gaps, new questions, and improvement opportunities. Regularly update training to handle evolving needs."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "24/7 instant customer support",
+      "description": "Always-on assistance—customers get answers immediately, any time of day"
+    },
+    {
+      "title": "Reduced support ticket volume",
+      "description": "Handle 60-80% of common inquiries automatically—team focuses on complex issues"
+    },
+    {
+      "title": "Faster lead qualification",
+      "description": "Chatbot asks qualifying questions, gathers information, schedules meetings—sales team gets warm, ready leads"
+    },
+    {
+      "title": "Better customer experience",
+      "description": "No wait times, no 'let me check and get back to you'—instant, accurate answers"
+    },
+    {
+      "title": "Multilingual support",
+      "description": "Serve global customers in their language without hiring multilingual staff"
+    },
+    {
+      "title": "Scalable without headcount",
+      "description": "Handle 10x conversation volume without adding support agents—automation scales effortlessly"
+    },
+    {
+      "title": "Consistent answers every time",
+      "description": "No variation in quality or accuracy—every user gets correct, helpful responses"
+    },
+    {
+      "title": "Lower support costs",
+      "description": "Reduce cost-per-ticket dramatically—chatbot handles volume at fraction of human agent cost"
+    },
+    {
+      "title": "Conversation insights",
+      "description": "Analytics reveal common questions, pain points, and opportunities to improve products or content"
+    }
+  ]
+},
+{
+  "slug": "online-store-development",
+  "heading": "Online Store Development",
+  "subHeading": "E-Commerce That Converts Browsers Into Buyers",
+  "text": "A beautiful store means nothing if customers abandon at checkout. We build e-commerce experiences optimized for conversion at every step - fast loading, intuitive navigation, frictionless checkout, and mobile-first design. Whether you're launching your first store or rebuilding an underperforming one, we create online shopping experiences that feel trustworthy, load instantly, and guide customers smoothly from product discovery to completed purchase.",
+
+  "youNeedUsIf": [
+    "Your current store is slow, outdated, or losing sales to competitors",
+    "High cart abandonment rates are killing your conversion rates",
+    "Mobile customers struggle with your desktop-focused design",
+    "Managing products and inventory is painful with your current platform",
+    "You're ready to sell online but don't know where to start",
+    "Payment processing feels clunky or customers don't trust the checkout",
+    "Your store can't scale with growing product catalog or traffic",
+    "You need custom features that template themes can't deliver",
+    "Selling on multiple channels but can't keep inventory synchronized",
+    "Product data management across channels is chaotic and error-prone"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Define E-Commerce Strategy",
+      "description": "We assess your needs - product types, volume, business model, technical requirements, multi-channel plans."
+    },
+    {
+      "title": "Conversion-Focused Design",
+      "description": "Every design decision aims to reduce friction and increase purchases. Clear product presentation, trust signals, intuitive navigation, strategic CTAs optimized for buying, not just browsing."
+    },
+    {
+      "title": "Mobile-First Development",
+      "description": "Most shopping happens on phones. We design for mobile first, then scale up to tablets and desktops. Touch-optimized, fast-loading, easy to use on any screen."
+    },
+    {
+      "title": "Streamlined Checkout Experience",
+      "description": "Guest checkout, saved payment methods, address autocomplete, minimal form fields. Every step optimized to reduce abandonment and get customers to complete purchase."
+    },
+    {
+      "title": "Payment & Security Integration",
+      "description": "Secure payment processing with multiple options - cards, digital wallets (Apple Pay, Google Pay), buy-now-pay-later (in available regions)."
+    },
+    {
+      "title": "Product & Inventory Management",
+      "description": "Easy-to-use admin for managing products, variants, pricing, inventory. Bulk editing, CSV imports, automated stock alerts, efficient catalog management. For complex catalogs, we implement PIM capabilities."
+    },
+    {
+      "title": "Multi-Channel Integration (When Needed)",
+      "description": "If you're selling beyond your own site, we integrate with marketplaces, social commerce, and other channels. Centralized inventory prevents overselling across all platforms."
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "Aggressive caching, image optimization, lazy loading. Stores load immediately because speed directly impacts conversion rates and SEO."
+    },
+    {
+      "title": "SEO & Marketing Integration",
+      "description": "SEO-optimized product pages, metadata, structured data. Integration with email marketing, analytics, ads platforms - track and optimize every channel."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "High-converting store design",
+      "description": "Every element optimized to move customers toward purchase - trust, clarity, and minimal friction"
+    },
+    {
+      "title": "Secure, trusted checkout",
+      "description": "Multiple payment options, SSL security, trust signals that reduce cart abandonment"
+    },
+    {
+      "title": "SEO-ready from launch",
+      "description": "Optimized structure, metadata, and content that helps customers find you organically"
+    },
+    {
+      "title": "Conversion Funnel Tracking",
+      "description": "See where customers drop off - product pages, cart, checkout. Identify and fix friction points systematically."
+    },
+    {
+      "title": "Customer Behavior Insights",
+      "description": "Browse patterns, search queries, popular categories—understand what customers want and how they shop."
+    },
+    {
+      "title": "Real-Time Dashboards",
+      "description": "Monitor sales, traffic, and key metrics in real-time—make decisions based on current data, not yesterday's reports."
+    },
+    {
+      "title": "Scalable infrastructure",
+      "description": "Handle traffic spikes during sales and growth without crashes or slowdowns"
+    }
+  ]
+},
+{
+  "slug": "shopify-app-development",
+  "heading": "Shopify App Development",
+  "subHeading": "Extend Shopify Beyond Its Limits",
+  "text": "Shopify is powerful, but standard themes and apps hit limits fast. Custom Shopify apps unlock unique functionality tailored to your business - specialized workflows, complex pricing rules, advanced inventory management, custom checkout experiences. We build native Shopify apps that integrate seamlessly with your store, automate operations, and deliver capabilities that off-the-shelf solutions can't match.",
+
+  "youNeedUsIf": [
+    "Standard Shopify features don't support your business model",
+    "You need unique pricing rules, discounts, or subscription models",
+    "Managing inventory across multiple locations or channels is chaos",
+    "Your workflow requires automation that existing apps don't offer",
+    "You want custom checkout experiences or post-purchase flows",
+    "Integration with external systems (ERP, 3PL, CRM) needs to be seamless",
+    "You're building a unique customer experience competitors can't replicate",
+    "Off-the-shelf apps almost work but miss critical features you need",
+    "Selling on multiple channels and need unified management from Shopify"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Requirements Discovery & Workflow Mapping",
+      "description": "We understand your Shopify pain points and operational needs. What manual processes need automation? What features are missing? We map current workflows and design improved ones."
+    },
+    {
+      "title": "Shopify API Integration Planning",
+      "description": "Design app architecture using Shopify's APIs—Admin API for backend operations, Storefront API for customer-facing features. Determine data sync, webhooks, and event triggers."
+    },
+    {
+      "title": "Custom App Development",
+      "description": "Build native Shopify apps using Shopify's frameworks and best practices. Apps feel integrated, not bolted on—consistent with Shopify's UI and user experience."
+    },
+    {
+      "title": "Admin Dashboard & Controls",
+      "description": "Create intuitive admin interfaces within Shopify. Manage app settings, view data, trigger actions—all within familiar Shopify admin environment."
+    },
+    {
+      "title": "Automation & Workflow Integration",
+      "description": "Automate repetitive tasks—inventory syncing, order processing, customer tagging, pricing updates. Workflows run in background without manual intervention."
+    },
+    {
+      "title": "Third-Party System Integration",
+      "description": "Connect Shopify with your ERP, warehouse management, accounting software, CRM, marketplaces. Real-time data flow eliminates manual entry and keeps systems in sync."
+    },
+    {
+      "title": "Testing & Shopify Compliance",
+      "description": "Rigorous testing across scenarios. Ensure compliance with Shopify's technical requirements and app store guidelines if public listing is planned."
+    },
+    {
+      "title": "Ongoing Maintenance & Updates",
+      "description": "Keep app compatible with Shopify platform updates. Add features as needs evolve. Provide support for any issues."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Native Shopify integration",
+      "description": "Apps that feel like built-in Shopify features - seamless UI, natural workflows, consistent experience"
+    },
+    {
+      "title": "Automated operations",
+      "description": "Eliminate manual tasks - inventory sync, order routing, customer segmentation, pricing updates all automatic"
+    },
+    {
+      "title": "Custom business logic",
+      "description": "Unique pricing rules, complex discounts, specialized workflows - exactly how your business operates"
+    },
+    {
+      "title": "Real-time data synchronization",
+      "description": "Shopify stays in sync with external systems - ERP, warehouse, CRM, accounting, marketplaces - no manual updates"
+    },
+    {
+      "title": "Multi-channel management",
+      "description": "If selling beyond Shopify, centralize control while maintaining presence across platforms"
+    },
+    {
+      "title": "Scalable automation",
+      "description": "Handle growing order volume and complexity without adding operational staff"
+    },
+    {
+      "title": "Competitive differentiation",
+      "description": "Unique capabilities and experiences that competitors using standard Shopify can't match"
+    },
+    {
+      "title": "Reliable performance",
+      "description": "Built following Shopify best practices - stable, efficient, no performance impact on store"
+    },
+    {
+      "title": "Future-proof compatibility",
+      "description": "Maintained to stay compatible with Shopify platform updates and new features"
+    }
+  ]
+},
+{
+  "slug": "payment-integration-services",
+  "heading": "Payment Integration Services",
+  "subHeading": "Accept Payments Securely, Globally, Your Way",
+  "text": "Payment processing should be invisible to customers and effortless for you. We integrate secure, flexible payment solutions that handle everything from simple card processing to complex subscription billing, multi-currency support, and alternative payment methods. Whether you need Stripe, PayPal, custom payment flows, or specialized billing logic, we build payment systems that just work - reducing failed transactions, recovering revenue, and supporting your exact business model.",
+
+  "youNeedUsIf": [
+    "Standard payment options don't support your pricing model",
+    "You need subscription billing, usage-based pricing, or tiered plans",
+    "Failed payments are costing revenue but you have no retry system",
+    "International sales require multi-currency and local payment methods",
+    "Your billing logic is complex - prorations, credits, custom schedules",
+    "Payment flow needs to be embedded seamlessly in your application",
+    "You want to reduce transaction fees by optimizing payment routing",
+    "Compliance requirements (PCI-DSS, SCA, local regulations) are overwhelming"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Business Model & Requirements Analysis",
+      "description": "Understand your pricing structure - one-time, recurring, usage-based, tiered? Payment methods needed? Geographic regions served? We map requirements to technical solutions."
+    },
+    {
+      "title": "Payment Gateway Selection & Setup",
+      "description": "Choose optimal gateway(s) - Stripe, PayPal, Square, Authorize.net, or regional providers. Consider fees, features, and geographic coverage. Set up merchant accounts and API credentials."
+    },
+    {
+      "title": "Secure Payment Flow Development",
+      "description": "Build PCI-compliant payment flows. Never store sensitive card data directly - use tokenization and secure payment processing through gateways."
+    },
+    {
+      "title": "Subscription & Recurring Billing",
+      "description": "Implement subscription management - trials, upgrades, downgrades, pauses, cancellations. Handle proration automatically. Sync billing with access control."
+    },
+    {
+      "title": "Failed Payment Recovery (Dunning)",
+      "description": "Automated retry logic for failed payments. Smart retry schedules based on failure type. Customer notification sequences to update payment methods."
+    },
+    {
+      "title": "Multi-Currency & International Support",
+      "description": "Dynamic currency conversion, local payment methods, compliance with regional regulations."
+    },
+    {
+      "title": "Payment Analytics & Reconciliation",
+      "description": "Dashboards tracking revenue, failed payments, churn, and customer lifetime value. Automated reconciliation with accounting systems."
+    },
+    {
+      "title": "Testing & Security Compliance",
+      "description": "Thorough testing with test cards and sandbox environments. Security audits to ensure PCI compliance and data protection."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Secure, PCI-compliant payment processing",
+      "description": "Customer payment data handled safely - you're never responsible for storing sensitive information"
+    },
+    {
+      "title": "Multiple payment methods",
+      "description": "Credit cards, debit cards, digital wallets (Apple Pay, Google Pay), bank transfers, buy-now-pay-later options"
+    },
+    {
+      "title": "Flexible subscription billing",
+      "description": "Automated recurring charges, trial periods, plan changes, proration, cancellation handling - all managed automatically"
+    },
+    {
+      "title": "Smart payment recovery",
+      "description": "Automated retry logic and customer communication that recovers failed payments and reduces churn"
+    },
+    {
+      "title": "Multi-currency support",
+      "description": "Accept payments globally in local currencies with automatic conversion and regional payment methods"
+    },
+    {
+      "title": "Custom billing logic",
+      "description": "Usage-based pricing, tiered subscriptions, volume discounts, custom billing schedules - the exact model you need"
+    },
+    {
+      "title": "Seamless user experience",
+      "description": "Payment flows embedded naturally in your application - no jarring redirects or broken experiences"
+    },
+    {
+      "title": "Real-time payment analytics",
+      "description": "Revenue tracking, subscription metrics, churn analysis, payment success rates - insights that drive decisions"
+    },
+    {
+      "title": "Fraud prevention",
+      "description": "Built-in fraud detection, 3D Secure authentication, risk scoring - protect your business and customers"
+    }
+  ]
+},
+{
+  "slug": "wordpress-plugin-development",
+  "heading": "WordPress Plugin Development",
+  "subHeading": "Extend WordPress to Do Exactly What You Need",
+  "text": "WordPress powers your site, but standard plugins only get you so far. Custom WordPress plugins add specialized functionality tailored to your exact requirements - without the bloat, conflicts, or limitations of generic solutions. We build secure, performant plugins that extend WordPress capabilities while maintaining compatibility, following best practices, and integrating seamlessly with your existing setup.",
+
+  "youNeedUsIf": [
+    "Existing plugins almost work but miss critical features you need",
+    "Multiple plugins conflict or slow your site down",
+    "You need specialized functionality no plugin offers",
+    "Generic plugins include features you don't use but pay for",
+    "Security concerns with poorly-coded third-party plugins",
+    "You want WooCommerce extended with custom e-commerce features",
+    "Integration with external systems requires custom development",
+    "Your workflow or business model doesn't fit standard plugin capabilities"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Requirements Analysis & WordPress Assessment",
+      "description": "Understand what functionality you need and why. Review current WordPress setup, theme, existing plugins. Identify potential conflicts and technical constraints."
+    },
+    {
+      "title": "Custom Plugin Architecture",
+      "description": "Design plugin structure following WordPress standards - proper hooks, filters, custom post types, taxonomies. Plan database schema if data storage needed."
+    },
+    {
+      "title": "Secure Development with Best Practices",
+      "description": "Code following WordPress Coding Standards. Proper data sanitization, validation, and security measures. Prevent SQL injection, XSS, and other vulnerabilities."
+    },
+    {
+      "title": "Admin Interface Development",
+      "description": "Create intuitive settings pages and management interfaces within WordPress admin. Familiar WordPress UI patterns for ease of use."
+    },
+    {
+      "title": "Frontend Functionality & Shortcodes",
+      "description": "Develop user-facing features with shortcodes, blocks, or widgets. Responsive design that matches your theme styling."
+    },
+    {
+      "title": "Integration & Compatibility",
+      "description": "Ensure compatibility with popular plugins (WooCommerce, ACF, Yoast, etc.) and WordPress updates. Test across different themes and configurations."
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "Efficient database queries, proper caching, lazy loading where appropriate. Plugins shouldn't slow your site down."
+    },
+    {
+      "title": "Documentation & Support",
+      "description": "Complete documentation for using and configuring the plugin. Training for your team. Ongoing maintenance and updates available."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Custom functionality built for your needs",
+      "description": "Exactly what you require - no bloat, no unused features, no compromises"
+    },
+    {
+      "title": "WordPress-native integration",
+      "description": "Feels like part of WordPress, not bolted on - familiar interfaces and workflows"
+    },
+    {
+      "title": "Secure, standards-compliant code",
+      "description": "Built following WordPress best practices - safe from common vulnerabilities"
+    },
+    {
+      "title": "Performance-optimized",
+      "description": "Efficient code that doesn't slow your site - proper caching and database optimization"
+    },
+    {
+      "title": "Conflict-free operation",
+      "description": "Compatible with popular plugins and themes - tested to prevent issues"
+    },
+    {
+      "title": "Easy to use admin interface",
+      "description": "Intuitive settings and management within familiar WordPress dashboard"
+    },
+    {
+      "title": "Complete ownership",
+      "description": "Your plugin, your code - modify or extend anytime without dependencies"
+    },
+    {
+      "title": "Long-term compatibility",
+      "description": "Maintained to work with WordPress updates and evolving requirements"
+    }
+  ]
+},
+{
+  "slug": "native-mobile-app-development",
+  "heading": "Native Mobile App Development",
+  "subHeading": "True Native Experiences That Users Love",
+  "text": "Native apps deliver the best performance, smoothest interactions, and full access to device capabilities. Whether you're building a new iOS or Android app from scratch or breathing new life into an aging one, we create mobile experiences that feel perfectly at home on each platform. Built with platform-native technologies, these apps respect design guidelines, leverage the latest features, and provide the polished experiences modern users expect.",
+
+  "youNeedUsIf": [
+    "You need deep hardware integration—camera, sensors, AR, health data, NFC",
+    "Platform-specific features are essential to your app's core functionality",
+    "Your app requires maximum performance and battery efficiency",
+    "Your audience expects premium, native-feeling experiences",
+    "You have an app idea that needs validation before full development",
+    "Built on deprecated technology that's increasingly hard to maintain",
+    "Crashes, bugs, and performance issues drive users away"
+  ],
+
+  "howWeDoIt": [
+    {
+      "title": "Discovery",
+      "description": "Understand your vision, target users, core functionality."
+    },
+    {
+      "title": "Interactive Prototyping (Optional Pre-Development)",
+      "description": "Test your app idea with high-fidelity prototypes before writing code. Users can tap, swipe, navigate & experience the concept interactively. Identify UX issues, validate flows, gather stakeholder alignment before development begins."
+    },
+    {
+      "title": "Platform Strategy & Requirements",
+      "description": "Define which platforms to target first - iOS, Android, or both simultaneously. Map features to platform capabilities. Identify platform-specific considerations and opportunities."
+    },
+    {
+      "title": "Native Design for Each Platform",
+      "description": "iOS apps follow Apple's Human Interface Guidelines. Android apps follow Material Design. Each platform gets design that feels natural to its users - not generic cross-platform compromises."
+    },
+    {
+      "title": "Swift Development for iOS",
+      "description": "Build iOS apps using Swift - Apple's modern, performant language. Full access to iOS frameworks, seamless integration with Apple ecosystem features."
+    },
+    {
+      "title": "Kotlin Development for Android",
+      "description": "Develop Android apps with Kotlin - Google's preferred language. Access to all Android APIs, optimized for diverse device ecosystem."
+    },
+    {
+      "title": "Platform Feature Integration",
+      "description": "Leverage platform-specific capabilities - ARKit/ARCore, HealthKit, Apple Pay/Google Pay, widgets, Siri/Google Assistant, push notifications, background processing."
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "Native code runs efficiently with minimal overhead. Optimize rendering, memory usage, battery consumption."
+    },
+    {
+      "title": "Rigorous Testing Across Devices",
+      "description": "Test on real devices - various screen sizes, OS versions, hardware configurations. Ensure consistent performance across device ecosystem."
+    },
+    {
+      "title": "App Store Optimization & Submission",
+      "description": "Prepare app store listings, screenshots, descriptions. Handle submission process for App Store and Google Play. Navigate review guidelines successfully."
+    }
+  ],
+
+  "whatYouGet": [
+    {
+      "title": "Validated concept (if prototyping first)",
+      "description": "Test your app idea with real users before expensive development"
+    },
+    {
+      "title": "Maximum performance and responsiveness",
+      "description": "Native code runs faster with smoother animations and better battery life than cross-platform alternatives"
+    },
+    {
+      "title": "Full platform capability access",
+      "description": "Use every device feature - advanced camera, AR, sensors, health data, platform-specific APIs"
+    },
+    {
+      "title": "Platform-appropriate design",
+      "description": "iOS apps that feel like iOS, Android apps that feel like Android - not generic compromises"
+    },
+    {
+      "title": "Latest features immediately",
+      "description": "Adopt new platform capabilities as soon as they're released. No waiting for cross-platform framework support"
+    },
+    {
+      "title": "Optimal user experience",
+      "description": "Gestures, transitions, interactions that match platform conventions - users feel immediately comfortable"
+    },
+    {
+      "title": "Better app store positioning",
+      "description": "Native apps often perform better in store rankings and reviews"
+    },
+    {
+      "title": "Superior stability and reliability",
+      "description": "Direct platform integration means fewer compatibility issues and edge cases"
+    },
+    {
+      "title": "Professional polish",
+      "description": "Native development allows pixel-perfect implementation of designs and interactions"
+    },
+    {
+      "title": "Future-proof investment",
+      "description": "As platforms evolve, native apps adapt more easily than cross-platform alternatives"
+    }
+  ]
+}
+]

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const AboutPage = () => {
 	return (
-		<div className="min-h-screen">
+		<div>
 			<TopSection />
 			<MissionSection />
 			<ValuesSection />

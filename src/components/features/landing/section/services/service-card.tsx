@@ -1,4 +1,5 @@
 import { motion, MotionValue, useTransform } from 'motion/react';
+import Link from 'next/link';
 
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -35,6 +36,10 @@ export const ServiceCard = ({
 				scale
 			}}
 		>
+			<Link
+				href={'/services'}
+				className="absolute inset-0 z-11"
+			/>
 			<Card className="shadow-xl/5">
 				<CardContent className="flex w-full max-w-5xl flex-col items-center gap-8 p-6 md:flex-row md:gap-16 md:p-10">
 					{/* Left Image / Graphic Side */}
